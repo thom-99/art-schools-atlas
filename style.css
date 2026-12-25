@@ -809,8 +809,8 @@ th:first-child {
   height: 32px;
   background: repeating-linear-gradient(
     to right,
-    #f7f7fb 0 calc(100% / 12 - 1px),
-    #ddd calc(100% / 12 - 1px) calc(100% / 12)
+    #f7f7fb 0 calc(100% / 14 - 1px),
+    #ddd calc(100% / 14 - 1px) calc(100% / 14)
   );
   margin: 6px 0;
 }

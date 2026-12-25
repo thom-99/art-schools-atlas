@@ -350,5 +350,218 @@
         "type": "Domanda"
       }
     ]
+  },
+  {
+    "course": "rufa-print",
+    "year": 2027,
+    "url": "https://www.unirufa.it/en/enroll/",
+    "events": [
+      {
+        "date": "2027-01-18",
+        "type": "Domanda",
+        "round": 1
+      },
+      {
+        "date": "2027-01-23",
+        "type": "Colloquio e portfolio",
+        "round": 1
+      },
+      {
+        "date": "2027-04-05",
+        "type": "Domanda",
+        "round": 2
+      },
+      {
+        "date": "2027-04-10",
+        "type": "Colloquio e portfolio",
+        "round": 2
+      },
+      {
+        "date": "2027-06-07",
+        "type": "Domanda",
+        "round": 3
+      },
+      {
+        "date": "2027-06-12",
+        "type": "Colloquio e portfolio",
+        "round": 3
+      },
+      {
+        "date": "2027-09-12",
+        "type": "Domanda",
+        "round": 4
+      },
+      {
+        "date": "2027-09-18",
+        "type": "Colloquio e portfolio",
+        "round": 4
+      },
+      {
+        "date": "2027-09-27",
+        "type": "Domanda",
+        "round": 5
+      },
+      {
+        "date": "2027-10-02",
+        "type": "Colloquio e portfolio",
+        "round": 5
+      }
+    ]
+  },
+  {
+    "course": "rufa-visual",
+    "year": 2027,
+    "url": "https://www.unirufa.it/en/enroll/",
+    "events": [
+      {
+        "date": "2027-01-18",
+        "type": "Domanda",
+        "round": 1
+      },
+      {
+        "date": "2027-01-23",
+        "type": "Colloquio e portfolio",
+        "round": 1
+      },
+      {
+        "date": "2027-04-05",
+        "type": "Domanda",
+        "round": 2
+      },
+      {
+        "date": "2027-04-10",
+        "type": "Colloquio e portfolio",
+        "round": 2
+      },
+      {
+        "date": "2027-06-07",
+        "type": "Domanda",
+        "round": 3
+      },
+      {
+        "date": "2027-06-12",
+        "type": "Colloquio e portfolio",
+        "round": 3
+      },
+      {
+        "date": "2027-09-12",
+        "type": "Domanda",
+        "round": 4
+      },
+      {
+        "date": "2027-09-18",
+        "type": "Colloquio e portfolio",
+        "round": 4
+      },
+      {
+        "date": "2027-09-27",
+        "type": "Domanda",
+        "round": 5
+      },
+      {
+        "date": "2027-10-02",
+        "type": "Colloquio e portfolio",
+        "round": 5
+      }
+    ]
+  },
+  {
+    "course": "ied-roma-visual-communication",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-13"
+      }
+    ]
+  },
+  {
+    "course": "ied-roma-design-for-public-spaces",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-13"
+      }
+    ]
+  },
+  {
+    "course": "ied-firenze-textile-design",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-13"
+      }
+    ]
+  },
+  {
+    "course": "ied-firenze-interior-design",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-13"
+      }
+    ]
+  },
+  {
+    "course": "ied-firenze-visual-communication-visual-cultures-for-spatial-and-digital-environments",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-13"
+      }
+    ]
+  },
+  {
+    "course": "ied-torino-interaction-design",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-12"
+      }
+    ]
+  },
+  {
+    "course": "ied-milano-visual-communication",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-13"
+      }
+    ]
+  },
+  {
+    "course": "ied-milano-interior-design",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-13"
+      }
+    ]
+  },
+  {
+    "course": "galli-painting-and-digital-art",
+    "year": 2027,
+    "url": "https://www.ied.edu/courses/master-of-arts",
+    "events": [
+      {
+        "type": "Inizio lezioni",
+        "date": "2027-10-13"
+      }
+    ]
   }
 ]

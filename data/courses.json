@@ -238,8 +238,8 @@
       "Professionale"
     ],
     "summary": "Si progettano sistemi di comunicazione per i marchi. Le esercitazioni mettono in relazione linguaggi visivi e contesti di consumo.",
-    "status": 3,
-    "reason": "La scheda consultata non chiarisce l’ammissione del DAPL06. Chiedere conferma alla segreteria.",
+    "status": 0,
+    "reason": "La documentazione di ammissione prevede il diploma accademico di primo livello. La scuola valuta il portfolio e la preparazione.",
     "url": "https://www.naba.it/en/postgraduate/communication-design-courses",
     "fee": [
       10550,
@@ -250,7 +250,10 @@
     "months": 24,
     "credits": "120 CFA",
     "degree": "Diploma accademico di secondo livello in Communication Design",
-    "mode": "In presenza · percorso inglese di febbraio 2027"
+    "mode": "In presenza · percorso inglese di febbraio 2027",
+    "requirements": "https://www.naba.it/en/postgraduate-application/admission-test",
+    "portfolio": "Portfolio di progetti artistici e professionali.",
+    "english": "B1 CEFR o IELTS Academic 5.0, secondo le condizioni di ammissione."
   },
   {
     "id": "ixd",
@@ -1043,5 +1046,442 @@
     ],
     "feeNote": "Ciclo 2026 · 400 € per ciascuno dei quattro semestri. Verificare la tariffa 2027.",
     "mode": "Campus Belval · tempo pieno, possibile status a tempo parziale"
+  },
+  {
+    "id": "rufa-print",
+    "school": "rufa",
+    "name": "Fine Arts – Printmaking",
+    "url": "https://www.unirufa.it/en/educational-offer/master-of-arts/fine-arts/",
+    "disciplines": [
+      "Incisione e stampa d’arte",
+      "Illustrazione",
+      "Editoria"
+    ],
+    "approach": [
+      "Artistico",
+      "Sperimentale",
+      "Tecnico"
+    ],
+    "summary": "Il percorso di stampa d’arte combina tecniche calcografiche, illustrazione e sperimentazione sull’immagine riproducibile. I progetti possono estendersi all’editoria d’arte.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "RUFA ammette diplomi accademici triennali. Per chi proviene da un’altra scuola accademica può richiedere fino a 12 CFA integrativi. Verificare la corrispondenza del DAPL06.",
+    "requirements": "https://www.unirufa.it/en/enroll/",
+    "portfolio": "Opere, progetti e materiali pertinenti da presentare al colloquio. Verificare formato e limiti nelle linee guida della sessione.",
+    "interview": "Colloquio motivazionale con la commissione e presentazione del portfolio.",
+    "english": "Certificazione B2, salvo esenzioni documentate.",
+    "application": "50 o 100 € per studenti italiani secondo la sessione. 100 € per studenti internazionali.",
+    "fee": [
+      10640,
+      17490
+    ],
+    "feeUrl": "https://www.unirufa.it/en/guidance/tuition-fees-and-financial-aid/",
+    "feeNote": "Primo anno, fasce ISEE. Inclusi 1.800 € di iscrizione e 140 € di tassa regionale. Verificare il tariffario 2027/28 e gli adeguamenti del secondo anno.",
+    "once": 490.84
+  },
+  {
+    "id": "rufa-visual",
+    "school": "rufa",
+    "name": "Visual and Innovation Design",
+    "url": "https://www.unirufa.it/offerta-formativa/corsi-accademici-di-secondo-livello/visual-and-innovation-design/",
+    "disciplines": [
+      "Grafica",
+      "Identità visiva",
+      "Motion design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Professionale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si progettano identità visive e sistemi di comunicazione. L’area multimediale comprende motion graphics, interazione ed esperienza utente.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "RUFA ammette diplomi accademici triennali. Per chi proviene da un’altra scuola accademica può richiedere fino a 12 CFA integrativi. Verificare la corrispondenza del DAPL06.",
+    "requirements": "https://www.unirufa.it/en/enroll/",
+    "portfolio": "Opere, progetti e materiali pertinenti da presentare al colloquio. Verificare formato e limiti nelle linee guida della sessione.",
+    "interview": "Colloquio motivazionale con la commissione e presentazione del portfolio.",
+    "english": "Certificazione B2, salvo esenzioni documentate.",
+    "application": "50 o 100 € per studenti italiani secondo la sessione. 100 € per studenti internazionali.",
+    "fee": [
+      10640,
+      17490
+    ],
+    "feeUrl": "https://www.unirufa.it/en/guidance/tuition-fees-and-financial-aid/",
+    "feeNote": "Primo anno, fasce ISEE. Inclusi 1.800 € di iscrizione e 140 € di tassa regionale. Verificare il tariffario 2027/28 e gli adeguamenti del secondo anno.",
+    "once": 490.84
+  },
+  {
+    "id": "domus-design",
+    "school": "domus",
+    "name": "Design Innovation",
+    "url": "https://www.domusacademy.com/courses/design/2-year-master-of-arts-in-design-innovation/",
+    "disciplines": [
+      "Design industriale e di prodotto",
+      "Design dei servizi"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si sperimentano materiali e strategie di innovazione per prodotti e servizi, con progetti di laboratorio e ricerca applicata.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "Il percorso richiede una formazione in design di prodotto, architettura o ambiti affini. Documentare competenze ed esperienza progettuale.",
+    "requirements": "https://www.domusacademy.com/contact-us/",
+    "grade": "Equivalente britannico 2:2. Per voti inferiori verificare la possibilità di accesso con un anno di esperienza pertinente.",
+    "english": "IELTS Academic 5.0 o equivalente, salvo esenzioni.",
+    "fee": [
+      17500,
+      17500
+    ],
+    "feeUrl": "https://www.domusacademy.com/fees-scholarships/",
+    "feeNote": "2027/28 · Tariffa annua UE per il biennio, con preiscrizione inclusa. Verificare eventuali adeguamenti al secondo anno.",
+    "once": 540
+  },
+  {
+    "id": "domus-fashion",
+    "school": "domus",
+    "name": "Fashion: Design, Art & Technology",
+    "url": "https://www.domusacademy.com/courses/fashion/2-year-master-in-fashion-design-art-technology/",
+    "disciplines": [
+      "Moda",
+      "Tessuti e accessori"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si sperimentano materiali avanzati e tecnologie digitali nella progettazione di abiti e collezioni.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "Sono ammessi diplomi accademici in arte, moda o design. Verificare la conversione del voto e la pertinenza del percorso.",
+    "requirements": "https://www.domusacademy.com/contact-us/",
+    "grade": "Equivalente britannico 2:2. Per voti inferiori verificare la possibilità di accesso con un anno di esperienza pertinente.",
+    "english": "IELTS Academic 5.0 o equivalente, salvo esenzioni.",
+    "fee": [
+      17500,
+      17500
+    ],
+    "feeUrl": "https://www.domusacademy.com/fees-scholarships/",
+    "feeNote": "2027/28 · Tariffa annua UE per il biennio, con preiscrizione inclusa. Verificare eventuali adeguamenti al secondo anno.",
+    "once": 540
+  },
+  {
+    "id": "ied-roma-visual-communication",
+    "school": "ied-roma",
+    "name": "Visual Communication – Data Ecologies for Decoding Complexity",
+    "url": "https://www.ied.edu/courses/rome/master-of-arts/visual-communication",
+    "disciplines": [
+      "Grafica",
+      "Design dell’informazione",
+      "Identità visiva"
+    ],
+    "approach": [
+      "Concettuale",
+      "Tecnico"
+    ],
+    "summary": "Si traducono dati complessi in sistemi visivi, identità e comunicazione digitale. Il percorso integra percezione ed etica della comunicazione.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "ied-roma-design-for-public-spaces",
+    "school": "ied-roma",
+    "name": "Design for Public Spaces",
+    "url": "https://www.ied.edu/courses/rome/master-of-arts/design-for-public-spaces",
+    "disciplines": [
+      "Progettazione degli spazi"
+    ],
+    "approach": [
+      "Sociale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si progettano interventi temporanei e riusi degli spazi pubblici romani in collaborazione con comunità e istituzioni.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "ied-firenze-textile-design",
+    "school": "ied-firenze",
+    "name": "Textile Design – Eco-Threads: Materials and Circularity",
+    "url": "https://www.ied.edu/courses/florence/master-of-arts/textile-design",
+    "disciplines": [
+      "Tessuti e accessori"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Tecnico"
+    ],
+    "summary": "Si sperimentano materiali sostenibili e stampa 3D con professionisti e distretti produttivi per progettare tessuti circolari.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "ied-firenze-interior-design",
+    "school": "ied-firenze",
+    "name": "Interior and Furniture Design",
+    "url": "https://www.ied.edu/courses/florence/master-of-arts/interior-design",
+    "disciplines": [
+      "Interni",
+      "Design industriale e di prodotto"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Professionale"
+    ],
+    "summary": "Si reinterpretano materiali e tecniche artigianali per sviluppare arredi e progetti di interni.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "ied-firenze-visual-communication-visual-cultures-for-spatial-and-digital-environments",
+    "school": "ied-firenze",
+    "name": "Visual Communication – Visual Cultures for Spatial and Digital Environments",
+    "url": "https://www.ied.edu/courses/florence/master-of-arts/visual-communication-visual-cultures-for-spatial-and-digital-environments",
+    "disciplines": [
+      "Grafica",
+      "Arti multimediali"
+    ],
+    "approach": [
+      "Concettuale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si progettano linguaggi visivi per ambienti fisici e digitali, esplorando il rapporto tra immagini e spazio.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "ied-torino-interaction-design",
+    "school": "ied-torino",
+    "name": "Interaction Design – Emerging Technologies for Products and Services",
+    "url": "https://www.ied.edu/courses/turin/master-of-arts/interaction-design",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI",
+      "Design dei servizi"
+    ],
+    "approach": [
+      "Tecnico",
+      "Interdisciplinare"
+    ],
+    "summary": "Si progettano interfacce ed ecosistemi di servizi che collegano persone, dati e dispositivi interattivi.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "ied-milano-visual-communication",
+    "school": "ied-milano",
+    "name": "Visual Communication",
+    "url": "https://www.ied.edu/courses/milan/master-of-arts/visual-communication",
+    "disciplines": [
+      "Grafica",
+      "Narrazione visiva"
+    ],
+    "approach": [
+      "Narrativo",
+      "Concettuale"
+    ],
+    "summary": "Si sviluppano narrazioni visive che collegano comunità e territorio, integrando tecnologia e cultura dell’immagine.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "ied-milano-interior-design",
+    "school": "ied-milano",
+    "name": "Interior Design – Spatial Practices for Gathering Cultures",
+    "url": "https://www.ied.edu/courses/milan/master-of-arts/interior-design",
+    "disciplines": [
+      "Interni",
+      "Progettazione degli spazi"
+    ],
+    "approach": [
+      "Sociale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si studiano le pratiche di incontro fra comunità per progettare interni e spazi condivisi.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "galli-painting-and-digital-art",
+    "school": "galli",
+    "name": "Painting and Digital Art",
+    "url": "https://www.accademiagalli.com/courses/como/master-of-arts/painting-and-digital-art",
+    "disciplines": [
+      "Arti multimediali",
+      "Animazione"
+    ],
+    "approach": [
+      "Artistico",
+      "Sperimentale"
+    ],
+    "summary": "I laboratori combinano pittura, video, animazione e codice. La ricerca sulle immagini si estende alle modalità di esposizione delle opere.",
+    "months": 24,
+    "credits": "120 CFA",
+    "title": "MA",
+    "mode": "In presenza · percorso in inglese",
+    "status": 1,
+    "reason": "La scuola valuta la coerenza del titolo con il corso. Per un percorso precedente diverso è previsto un colloquio sulle competenze. Verificare la pertinenza del DAPL06.",
+    "requirements": "https://www.ied.edu/other-pdf/admissions/procedure-eng/ADMISSION_AND_ENROLMENT_PROCEDURES_MASTER_OF_ARTS.pdf",
+    "english": "B2, con verifica linguistica in assenza di certificazione valida.",
+    "portfolio": "Consigliato per percorsi precedenti diversi. PDF unico fino a 8 MB oppure sito web, con esempi di ricerca e processo.",
+    "interview": "Richiesto per studi precedenti non coerenti con il corso.",
+    "feeUrl": "https://www.ied.edu/study-in-italy/master-of-arts",
+    "feeNote": "Tariffa 2027/28 da verificare. Per studenti UE sono previste fasce di reddito."
+  },
+  {
+    "id": "naba-product",
+    "school": "naba",
+    "name": "Product & Service Design",
+    "title": "MA",
+    "disciplines": [
+      "Design industriale e di prodotto",
+      "Design dei servizi"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Professionale"
+    ],
+    "summary": "In laboratorio si sviluppano prodotti e servizi a partire dai bisogni degli utenti, con progetti di gruppo e prototipi.",
+    "status": 0,
+    "reason": "La documentazione di ammissione prevede il diploma accademico di primo livello. La scuola valuta il portfolio e la preparazione.",
+    "url": "https://www.naba.it/en/postgraduate/product-and-service-design-courses",
+    "fee": [
+      10550,
+      21850
+    ],
+    "feeNote": "Febbraio 2027 · Fasce UE per reddito prodotto in UE e residenza da almeno tre anni. Tassa regionale inclusa.",
+    "feeUrl": "https://www.naba.it/en/postgraduate-application/tuition-fee-scholarships-financial-aid",
+    "months": 24,
+    "credits": "120 CFA",
+    "degree": "Diploma accademico di secondo livello in Design",
+    "mode": "In presenza · percorso inglese di febbraio 2027",
+    "requirements": "https://www.naba.it/en/postgraduate-application/admission-test",
+    "portfolio": "Portfolio di progetti artistici e professionali.",
+    "english": "B1 CEFR o IELTS Academic 5.0, secondo le condizioni di ammissione."
+  },
+  {
+    "id": "naba-fashion",
+    "school": "naba",
+    "name": "Fashion Design",
+    "title": "MA",
+    "disciplines": [
+      "Moda",
+      "Tessuti e accessori"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Professionale"
+    ],
+    "summary": "Si sviluppano collezioni attraverso ricerca sui materiali, sperimentazione tessile e progettazione di capi.",
+    "status": 0,
+    "reason": "La documentazione di ammissione prevede il diploma accademico di primo livello. La scuola valuta il portfolio e la preparazione.",
+    "url": "https://www.naba.it/en/postgraduate/fashion-and-textile-design-courses",
+    "fee": [
+      10550,
+      21850
+    ],
+    "feeNote": "Febbraio 2027 · Fasce UE per reddito prodotto in UE e residenza da almeno tre anni. Tassa regionale inclusa.",
+    "feeUrl": "https://www.naba.it/en/postgraduate-application/tuition-fee-scholarships-financial-aid",
+    "months": 24,
+    "credits": "120 CFA",
+    "degree": "Diploma accademico di secondo livello in Fashion and Textile Design",
+    "mode": "In presenza · percorso inglese di febbraio 2027",
+    "requirements": "https://www.naba.it/en/postgraduate-application/admission-test",
+    "portfolio": "Portfolio di progetti artistici e professionali.",
+    "english": "B1 CEFR o IELTS Academic 5.0, secondo le condizioni di ammissione."
   }
 ]

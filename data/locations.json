@@ -247,5 +247,33 @@
     "country": "LUX",
     "lat": 49.5,
     "lng": 5.95
+  },
+  {
+    "id": "roma",
+    "city": "Roma",
+    "lat": 41.902,
+    "lng": 12.496,
+    "country": "ITA"
+  },
+  {
+    "id": "firenze",
+    "city": "Firenze",
+    "lat": 43.77,
+    "lng": 11.25,
+    "country": "ITA"
+  },
+  {
+    "id": "torino",
+    "city": "Torino",
+    "lat": 45.07,
+    "lng": 7.69,
+    "country": "ITA"
+  },
+  {
+    "id": "como",
+    "city": "Como",
+    "lat": 45.81,
+    "lng": 9.08,
+    "country": "ITA"
   }
 ]

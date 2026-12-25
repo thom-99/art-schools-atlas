@@ -42,7 +42,7 @@ for (const width of [1440, 390]) {
   };
   const val = (s) => vm.runInContext(s, ctx);
   assert.equal(val("mobile()"), width === 390);
-  assert.equal(val("found.length"), 37);
+  assert.equal(val("found.length"), 44);
   click("[data-menu=all]");
   assert(!q("[data-menu=disciplines]"));
   assert(!q("[data-field=disciplines]"));
@@ -52,7 +52,7 @@ for (const width of [1440, 390]) {
   click("[data-set=none]");
   assert.equal(val("results.length"), 0);
   click("[data-set=inverse]");
-  assert.equal(val("found.length"), 37);
+  assert.equal(val("found.length"), 44);
   click(".popfoot .primary");
   function select(selector, value, type = "change") {
     const el = q(selector);
@@ -64,15 +64,15 @@ for (const width of [1440, 390]) {
   click(width === 390 ? "[data-menu=all]" : "[data-menu=intl]");
   select("[data-field=intl]", "5", "input");
   click(".popfoot .primary");
-  assert.equal(val("found.length"), 5);
+  assert.equal(val("found.length"), 7);
   assert(val("found.every(s=>Math.round(s.intl)===5)"));
-  assert.equal(document.querySelectorAll(".pin").length, 5);
+  assert.equal(document.querySelectorAll(".pin").length, 6);
   click("nav [data-view=Elenco]");
   select("#sort", "intl");
   assert.equal(val("found[0].id"), "aalto");
   val("restore();render()");
   assert.equal(val("sort"), "intl");
-  assert.equal(val("found.length"), 5);
+  assert.equal(val("found.length"), 7);
   click("[data-school=aalto]");
   assert(q(".evidence").textContent.includes("117 nazionalità"));
   const summary = q(".evidence summary");
@@ -83,6 +83,12 @@ for (const width of [1440, 390]) {
   click("[data-menu=all]");
   click(".popfoot [data-action=reset]");
   click("nav [data-view=Mappa]");
+  click("[data-city=roma]");
+  click("[data-school=rufa]");
+  click("[data-course=rufa-print]");
+  assert(q("#panel").textContent.includes("12 CFA"));
+  assert(q("#panel").textContent.includes("turno 5"));
+  click("[data-action=dismiss]");
   click("[data-city=mi]");
   assert(q("[data-school=poli]"));
   click("[data-school=poli]");

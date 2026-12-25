@@ -54,8 +54,8 @@ test("JSON, collegamenti tra record e fonti", () => {
 test("Paesi e conteggi distinti", () => {
   assert.equal(filter({ countries: [] }).length, 0);
   const milan = filter({ q: "MILANO" });
-  assert.equal(new Set(milan.map((c) => c.school)).size, 2);
-  assert.equal(milan.length, 3);
+  assert.equal(new Set(milan.map((c) => c.school)).size, 4);
+  assert.equal(milan.length, 9);
   assert.equal(
     filter({ countries: ["ESP", "PRT"], disciplines: ["Fumetto", "Illustrazione"], fee: 3000 })
       .length,
@@ -123,4 +123,14 @@ test("Copertura e stime internazionali documentate", () => {
       courses.filter((c) => Math.round(c.school.intl) >= Number(intl)),
     );
   }
+});
+
+test("Italia, illustrazione e sessioni RUFA", () => {
+  const italian = filter({ countries: ["ITA"] });
+  assert.equal(italian.length, 18);
+  assert.equal(new Set(italian.map(c => c.loc.city)).size, 5);
+  const print = course("rufa-print");
+  assert(filter({ countries: ["ITA"], disciplines: ["Illustrazione"] }).includes(print));
+  assert.equal(windows(print, 2027).length, 5);
+  assert(filter({ period: "2027-09" }).includes(print));
 });

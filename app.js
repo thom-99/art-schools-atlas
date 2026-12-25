@@ -354,10 +354,12 @@ const eventLabel = (e) =>
   e.type + (e.round ? " · turno " + e.round : "") + (e.time ? " · " + e.time : "");
 function next(c) {
   const dates = events(c, f.year).filter((e) => e.type !== "Apertura" && e.date >= today());
+  if (dates[0]?.type === "Inizio lezioni" && !windows(c, f.year).length)
+    return "Domanda da verificare · " + eventLabel(dates[0]) + " " + dateText(dates[0].date);
   return dates.length
     ? dateText(dates[0].date) + " · " + eventLabel(dates[0])
     : events(c, f.year).length
-      ? "Ciclo concluso"
+      ? "Nessuna altra data confermata"
       : "Date da pubblicare";
 }
 function compareBtn(c) {
@@ -566,11 +568,11 @@ function calendar() {
   } else if (cal === "Date") body = dated.map(({ e, c }) => eventRow(c, e)).join("");
   else {
     const start = Date.UTC(f.year - 1, 8, 1),
-      span = Date.UTC(f.year, 8, 1) - start;
+      span = Date.UTC(f.year, 10, 1) - start;
     const at = (d) => (100 * (Date.parse(d) - start)) / span;
     body =
       '<div class="table"><div class="timeline"><div class="track">' +
-      ["Set", "Ott", "Nov", "Dic", "Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago"]
+      ["Set", "Ott", "Nov", "Dic", "Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago", "Set", "Ott"]
         .map((m) => "<span>" + m + "</span>")
         .join("") +
       "</div>";

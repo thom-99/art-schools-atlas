@@ -4,7 +4,7 @@ Apri **Atlante.html** nel browser. Il file contiene l’interfaccia, il catalogo
 
 ## Consultazione
 
-- Seleziona un segnaposto o una scuola, poi apri un corso. A Milano il segnaposto apre prima le due scuole. Sulla mappa puoi usare le frecce e i tasti + e −.
+- Seleziona un segnaposto o una scuola, poi apri un corso. A Milano il segnaposto apre le quattro scuole. Sulla mappa puoi usare le frecce e i tasti + e −.
 - In **Mappa** il filtro per disciplina è sospeso. Le scelte tornano attive in **Elenco**, **Calendario** e **Confronta**. La ricerca sulla mappa considera solo scuola, città, corso e titolo.
 - Usa **Internazionalità** sulla mappa o **Filtri → Scuola** per impostare il minimo di stelle. Puoi anche colorare la mappa in base alla stima oppure ordinare le scuole per media decrescente. Le schede spiegano gli indicatori e rimandano alle fonti. Le stelle sono stime redazionali arrotondate, basate su dati di anni e ambiti diversi.
 - Con **Confronta** puoi affiancare fino a quattro corsi. Il calendario distingue il giorno della domanda dalla consegna dei documenti, se la scuola pubblica date diverse.
@@ -13,7 +13,7 @@ Apri **Atlante.html** nel browser. Il file contiene l’interfaccia, il catalogo
 
 ## Stato dei dati
 
-Il prototipo considera l’ingresso 2027. Comprende 37 scuole e 40 corsi nei 14 Paesi previsti. In **Metodo** trovi la copertura, i casi aperti e i criteri di valutazione. Nella vista Elenco la ricerca di esempio in Spagna e Portogallo restituisce zero risultati nel campione. Per provare il confronto con un limite di 3.000 € annui seleziona invece Finlandia e Svezia, poi Grafica.
+Il prototipo considera l’ingresso 2027. Comprende 44 sedi e 55 corsi nei 14 Paesi previsti. In Italia sono presenti 18 corsi in 9 sedi. Le sedi IED sono conteggiate separatamente. In **Metodo** trovi la copertura, i casi aperti e i criteri di valutazione. Nella vista Elenco la ricerca di esempio in Spagna e Portogallo restituisce zero risultati nel campione. Per provare il confronto con un limite di 3.000 € annui seleziona invece Finlandia e Svezia, poi Grafica.
 
 Il censimento nazionale e la verifica integrale di titoli, percorsi linguistici e requisiti sono da completare. Le date non confermate non vengono ripetute automaticamente l’anno successivo. Le tariffe possono riferirsi all’ultimo anno disponibile. Per la candidatura fa fede il bando ufficiale. Le prove raccolte non bastano per pubblicare punteggi accademici.
 

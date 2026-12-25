@@ -204,9 +204,10 @@
         "note": "Accademia · oltre 100 Paesi rappresentati."
       },
       {
-        "score": 3,
+        "score": 5,
         "url": "https://www.naba.it/en/postgraduate/communication-design-courses",
-        "note": "Percorso in inglese · Visual Design and Marketing Communication"
+        "note": "Corsi in inglese censiti · Visual Design and Marketing Communication e Product & Service Design e Fashion Design",
+        "more": "https://www.naba.it/en/postgraduate/product-and-service-design-courses"
       },
       {
         "score": 4,
@@ -987,6 +988,213 @@
         "note": "Ateneo · oltre 40 destinazioni extraeuropee nel Global Exchange Programme."
       },
       null
+    ]
+  },
+  {
+    "id": "rufa",
+    "name": "RUFA – Rome University of Fine Arts",
+    "location": "roma",
+    "url": "https://www.unirufa.it/en/",
+    "description": "L’accademia romana affianca la pratica in atelier alla ricerca sui linguaggi visivi e alla comunicazione digitale.",
+    "type": "Privata",
+    "international": [
+      {
+        "score": 3,
+        "url": "https://www.unirufa.it/wp-content/uploads/2024/06/RUFA_AR_2022_WEB.pdf#page=34",
+        "note": "Accademia · il rapporto 2022 documenta le provenienze degli studenti internazionali."
+      },
+      {
+        "score": 5,
+        "url": "https://www.unirufa.it/en/educational-offer/master-of-arts/fine-arts/",
+        "note": "Corsi in inglese censiti · Fine Arts – Printmaking e Visual and Innovation Design",
+        "more": "https://www.unirufa.it/offerta-formativa/corsi-accademici-di-secondo-livello/visual-and-innovation-design/"
+      },
+      {
+        "score": 3,
+        "url": "https://www.unirufa.it/en/service-and-facilities/erasmus-program/",
+        "note": "Accademia · mobilità Erasmus+ per studenti, docenti e personale."
+      },
+      null
+    ]
+  },
+  {
+    "id": "domus",
+    "name": "Domus Academy",
+    "location": "mi",
+    "url": "https://www.domusacademy.com/",
+    "description": "La scuola milanese organizza laboratori di design e moda con aziende e professionisti.",
+    "type": "Privata",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.domusacademy.com/the-school/",
+        "note": "Accademia · 93% di studenti internazionali e oltre 65 nazionalità."
+      },
+      {
+        "score": 5,
+        "url": "https://www.domusacademy.com/courses/design/2-year-master-of-arts-in-design-innovation/",
+        "note": "Corsi in inglese censiti · Design Innovation e Fashion: Design, Art & Technology",
+        "more": "https://www.domusacademy.com/courses/fashion/2-year-master-in-fashion-design-art-technology/"
+      },
+      null,
+      {
+        "score": 4,
+        "url": "https://www.domusacademy.com/companies/",
+        "note": "Accademia · laboratori ricorrenti con imprese italiane e internazionali."
+      }
+    ]
+  },
+  {
+    "id": "ied-roma",
+    "name": "IED – Istituto Europeo di Design, Roma",
+    "location": "roma",
+    "url": "https://www.ied.edu/",
+    "description": "La sede romana propone percorsi di comunicazione visiva e progettazione degli spazi collettivi.",
+    "type": "Privata",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.50anni.ied.edu/upl/ckuploads/files/Downloads/IED%20company%20profile.pdf#page=1",
+        "note": "Rete IED · studenti da circa 100 Paesi nel profilo del gruppo. Dato aggregato tra sedi."
+      },
+      {
+        "score": 5,
+        "url": "https://www.ied.edu/courses/rome/master-of-arts/visual-communication",
+        "note": "Corsi in inglese censiti · Visual Communication – Data Ecologies for Decoding Complexity e Design for Public Spaces",
+        "more": "https://www.ied.edu/courses/rome/master-of-arts/design-for-public-spaces"
+      },
+      {
+        "score": 2,
+        "url": "https://www.ied.edu/students/international-opportunities/erasmus",
+        "note": "Rete IED · la pagina Erasmus+ riguarda il primo ciclo. Verificare la mobilità per il biennio."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ied.edu/about-us",
+        "note": "Rete IED · collaborazioni accademiche e partecipazione a Cumulus, ELIA e WDO."
+      }
+    ]
+  },
+  {
+    "id": "ied-firenze",
+    "name": "IED – Istituto Europeo di Design, Firenze",
+    "location": "firenze",
+    "url": "https://www.ied.edu/",
+    "description": "A Firenze si studiano materiali, artigianato e cultura visiva attraverso progetti di design.",
+    "type": "Privata",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.50anni.ied.edu/upl/ckuploads/files/Downloads/IED%20company%20profile.pdf#page=1",
+        "note": "Rete IED · studenti da circa 100 Paesi nel profilo del gruppo. Dato aggregato tra sedi."
+      },
+      {
+        "score": 5,
+        "url": "https://www.ied.edu/courses/florence/master-of-arts/textile-design",
+        "note": "Corsi in inglese censiti · Textile Design – Eco-Threads: Materials and Circularity e Interior and Furniture Design e Visual Communication – Visual Cultures for Spatial and Digital Environments",
+        "more": "https://www.ied.edu/courses/florence/master-of-arts/interior-design"
+      },
+      {
+        "score": 2,
+        "url": "https://www.ied.edu/students/international-opportunities/erasmus",
+        "note": "Rete IED · la pagina Erasmus+ riguarda il primo ciclo. Verificare la mobilità per il biennio."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ied.edu/about-us",
+        "note": "Rete IED · collaborazioni accademiche e partecipazione a Cumulus, ELIA e WDO."
+      }
+    ]
+  },
+  {
+    "id": "ied-torino",
+    "name": "IED – Istituto Europeo di Design, Torino",
+    "location": "torino",
+    "url": "https://www.ied.edu/",
+    "description": "La sede torinese esplora la relazione fra tecnologie, oggetti e servizi.",
+    "type": "Privata",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.50anni.ied.edu/upl/ckuploads/files/Downloads/IED%20company%20profile.pdf#page=1",
+        "note": "Rete IED · studenti da circa 100 Paesi nel profilo del gruppo. Dato aggregato tra sedi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ied.edu/courses/turin/master-of-arts/interaction-design",
+        "note": "Corsi in inglese censiti · Interaction Design – Emerging Technologies for Products and Services"
+      },
+      {
+        "score": 2,
+        "url": "https://www.ied.edu/students/international-opportunities/erasmus",
+        "note": "Rete IED · la pagina Erasmus+ riguarda il primo ciclo. Verificare la mobilità per il biennio."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ied.edu/about-us",
+        "note": "Rete IED · collaborazioni accademiche e partecipazione a Cumulus, ELIA e WDO."
+      }
+    ]
+  },
+  {
+    "id": "ied-milano",
+    "name": "IED – Istituto Europeo di Design, Milano",
+    "location": "mi",
+    "url": "https://www.ied.edu/",
+    "description": "A Milano la scuola sviluppa progetti di comunicazione e interni in dialogo con le comunità.",
+    "type": "Privata",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.50anni.ied.edu/upl/ckuploads/files/Downloads/IED%20company%20profile.pdf#page=1",
+        "note": "Rete IED · studenti da circa 100 Paesi nel profilo del gruppo. Dato aggregato tra sedi."
+      },
+      {
+        "score": 5,
+        "url": "https://www.ied.edu/courses/milan/master-of-arts/visual-communication",
+        "note": "Corsi in inglese censiti · Visual Communication e Interior Design – Spatial Practices for Gathering Cultures",
+        "more": "https://www.ied.edu/courses/milan/master-of-arts/interior-design"
+      },
+      {
+        "score": 2,
+        "url": "https://www.ied.edu/students/international-opportunities/erasmus",
+        "note": "Rete IED · la pagina Erasmus+ riguarda il primo ciclo. Verificare la mobilità per il biennio."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ied.edu/about-us",
+        "note": "Rete IED · collaborazioni accademiche e partecipazione a Cumulus, ELIA e WDO."
+      }
+    ]
+  },
+  {
+    "id": "galli",
+    "name": "Accademia di Belle Arti Aldo Galli",
+    "location": "como",
+    "url": "https://www.accademiagalli.com/",
+    "description": "L’accademia di Como, parte della rete IED, combina pratica artistica e ricerca sui media digitali.",
+    "type": "Privata",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.50anni.ied.edu/upl/ckuploads/files/Downloads/IED%20company%20profile.pdf#page=1",
+        "note": "Rete IED · studenti da circa 100 Paesi nel profilo del gruppo. Dato aggregato tra sedi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.accademiagalli.com/courses/como/master-of-arts/painting-and-digital-art",
+        "note": "Corsi in inglese censiti · Painting and Digital Art"
+      },
+      {
+        "score": 2,
+        "url": "https://www.ied.edu/students/international-opportunities/erasmus",
+        "note": "Rete IED · la pagina Erasmus+ riguarda il primo ciclo. Verificare la mobilità per il biennio."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ied.edu/about-us",
+        "note": "Rete IED · collaborazioni accademiche e partecipazione a Cumulus, ELIA e WDO."
+      }
     ]
   }
 ]
