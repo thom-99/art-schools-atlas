@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "vcd",
+    "school": "aalto",
+    "name": "Visual Communication Design",
+    "title": "MA",
+    "disciplines": [
+      "Grafica",
+      "Tipografia",
+      "Narrazione visiva",
+      "Design dell’informazione"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Di ricerca",
+      "Narrativo"
+    ],
+    "summary": "Si costruisce una pratica di comunicazione visiva tra caratteri, dati e racconto. I progetti esplorano il rapporto fra testi e immagini.",
+    "status": 1,
+    "reason": "È richiesto un primo ciclo pertinente. Documentare la pratica visiva nel portfolio.",
+    "url": "https://www.aalto.fi/en/study-options/visual-communication-design-master-of-arts-art-and-design",
+    "fee": [
+      66,
+      136
+    ],
+    "feeNote": "2026 · Esenzione UE. Unione studentesca 66 €, sanità circa 70 € se dovuta.",
+    "feeUrl": "https://www.aalto.fi/sites/default/files/2026-03/Certificate-of-required-funds_2026.pdf",
+    "months": 24,
+    "credits": "120 ECTS",
+    "portfolio": "PDF, massimo 15 pagine e 1 GB. Opere temporali fino a 5 minuti complessivi.",
+    "test": "Visualizzazione originale su tema urgente in un secondo PDF fino a 1 GB.",
+    "letter": "Richiesta"
+  },
+  {
+    "id": "coid",
+    "school": "aalto",
+    "name": "Collaborative and Industrial Design",
+    "title": "MA",
+    "disciplines": [
+      "Design industriale e di prodotto",
+      "Design dei servizi"
+    ],
+    "approach": [
+      "Interdisciplinare",
+      "Di ricerca"
+    ],
+    "summary": "Si progettano prodotti e servizi sostenibili. Nei laboratori si lavora con utenti, specialisti e partner industriali.",
+    "status": 1,
+    "reason": "Verificare la pertinenza del primo ciclo e presentare progetti di design.",
+    "url": "https://www.aalto.fi/en/study-options/collaborative-and-industrial-design-master-of-arts-art-and-design",
+    "fee": [
+      66,
+      136
+    ],
+    "feeNote": "2026 · Esenzione UE. Unione studentesca 66 €, sanità circa 70 € se dovuta.",
+    "feeUrl": "https://www.aalto.fi/sites/default/files/2026-03/Certificate-of-required-funds_2026.pdf",
+    "months": 24,
+    "credits": "120 ECTS",
+    "portfolio": "PDF, 4–14 pagine, 30 MB. Includere 4–6 lavori con schede di contesto."
+  },
+  {
+    "id": "mad",
+    "school": "bau",
+    "name": "Media Art and Design – Interface Design",
+    "title": "MFA",
+    "disciplines": [
+      "Interaction design",
+      "Arti multimediali"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Tecnico",
+      "Artistico"
+    ],
+    "summary": "Il percorso Interface Design permette di lavorare in inglese. Si sperimentano installazioni con sensori e microcontrollori.",
+    "status": 1,
+    "reason": "Verificare l’equivalenza con Media Art and Design. Per un primo ciclo di sei semestri sono previsti due semestri integrativi inclusi nella durata indicata.",
+    "url": "https://www.uni-weimar.de/en/studies/degree-programmes/media-art-and-design-mfa/",
+    "months": 24,
+    "credits": "120 ECTS",
+    "english": "Inglese C1 e tedesco A2",
+    "portfolio": "PDF fino a 20 MB ed eventuali link a opere interattive."
+  },
+  {
+    "id": "social",
+    "school": "dae",
+    "name": "Social Design",
+    "title": "MA",
+    "disciplines": [
+      "Design dei servizi"
+    ],
+    "approach": [
+      "Sociale",
+      "Concettuale",
+      "Di ricerca"
+    ],
+    "summary": "Si studiano le implicazioni politiche del progetto. La ricerca sul campo traduce bisogni collettivi in interventi di design sociale.",
+    "status": 1,
+    "reason": "Con un titolo artistico va dimostrata l’affinità con il design.",
+    "url": "https://www.designacademy.nl/page/5839/social-design",
+    "fee": [
+      2771,
+      2771
+    ],
+    "feeNote": "2027/28 · Tariffa legale UE, da confermare in caso di precedente titolo finanziato nei Paesi Bassi.",
+    "feeUrl": "https://www.designacademy.nl/page/487/tuition-fees-and-living-expenses",
+    "months": 24,
+    "credits": "120 ECTS",
+    "portfolio": "Documento unico con immagini e testi sul processo di ricerca.",
+    "requirements": "https://www.designacademy.nl/page/451/masters-q-a"
+  },
+  {
+    "id": "play",
+    "school": "kolding",
+    "name": "Design for Play",
+    "title": "MA",
+    "disciplines": [
+      "Design industriale e di prodotto",
+      "Interaction design"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si progettano esperienze ludiche. Laboratori e lavori di gruppo permettono di provare nuovi modi di imparare attraverso il gioco.",
+    "status": 1,
+    "reason": "Occorre dimostrare la pertinenza degli studi precedenti.",
+    "url": "https://www.designskolenkolding.dk/en/line-of-study/play",
+    "fee": [
+      0,
+      0
+    ],
+    "feeNote": "Esenzione UE sulla retta.",
+    "feeUrl": "https://www.designskolenkolding.dk/en/study-at-the-school/master/masters-programme-admission-and-requirements",
+    "months": 24,
+    "credits": "120 ECTS",
+    "requirements": "https://www.designskolenkolding.dk/en/study-at-the-school/master/masters-programme-admission-and-requirements"
+  },
+  {
+    "id": "vc",
+    "school": "konst",
+    "name": "Visual Communication",
+    "title": "MFA",
+    "disciplines": [
+      "Illustrazione",
+      "Grafica",
+      "Narrazione visiva"
+    ],
+    "approach": [
+      "Artistico",
+      "Sociale",
+      "Narrativo"
+    ],
+    "summary": "Si sviluppa un progetto personale di comunicazione visiva. Il lavoro collettivo del primo semestre prepara le revisioni con docenti e professionisti.",
+    "status": 0,
+    "reason": "Sono ammessi titoli in belle arti di almeno 180 crediti o equivalenti. L’equipollenza è valutata dalla scuola.",
+    "url": "https://www.konstfack.se/en/Education/Masters-Degree-Programmes/Visual-Communication/",
+    "fee": [
+      0,
+      0
+    ],
+    "feeNote": "Esenzione UE sulla retta.",
+    "feeUrl": "https://www.konstfack.se/en/Education/Being-a-student-at-Konstfack/Funding-and-living-costs/",
+    "months": 24,
+    "credits": "120 ECTS",
+    "portfolio": "PDF A4 orizzontale, 10 pagine. Indice, 8 pagine con massimo 20 immagini o film, lettera finale. 300 MB per file, 500 MB totali.",
+    "letter": "Pagina 10 del PDF",
+    "interview": "Possibile tra febbraio e marzo 2027",
+    "english": "Equivalente a English 6 svedese"
+  },
+  {
+    "id": "craft",
+    "school": "konst",
+    "name": "CRAFT! – Textiles",
+    "title": "MFA",
+    "disciplines": [
+      "Tessuti e accessori"
+    ],
+    "approach": [
+      "Artistico",
+      "Di ricerca"
+    ],
+    "summary": "La ricerca tessile parte dalla pratica artigianale. Il progetto indaga come i tessuti trasmettono codici culturali e valori sociali.",
+    "status": 1,
+    "reason": "Serve una specializzazione tessile o preparazione equivalente. Verificare gli esami e la pratica documentata.",
+    "url": "https://www.konstfack.se/en/Education/Masters-Degree-Programmes/CRAFT/Textiles/",
+    "fee": [
+      0,
+      0
+    ],
+    "feeNote": "Esenzione UE sulla retta.",
+    "feeUrl": "https://www.konstfack.se/en/Education/Being-a-student-at-Konstfack/Funding-and-living-costs/",
+    "months": 24,
+    "credits": "120 ECTS",
+    "english": "Equivalente a English 6 svedese",
+    "portfolio": "Quattro PDF. Portfolio con massimo 20 immagini e schede, 5 MB. Relazione separata fino a 5 MB.",
+    "interview": "Possibile tra febbraio e marzo 2027"
+  },
+  {
+    "id": "story",
+    "school": "luca",
+    "name": "Visual Arts – Graphic Design: Graphic Storytelling",
+    "title": "MA",
+    "disciplines": [
+      "Fumetto",
+      "Illustrazione",
+      "Narrazione visiva"
+    ],
+    "approach": [
+      "Narrativo",
+      "Artistico",
+      "Di ricerca"
+    ],
+    "summary": "Si sviluppa una narrazione per immagini su carta o in digitale. Revisioni collettive, scrittura critica e presentazioni accompagnano la produzione.",
+    "status": 3,
+    "reason": "La scheda consultata non chiarisce l’ammissione del DAPL06. Chiedere conferma alla segreteria.",
+    "url": "https://www.luca-arts.be/en/master-graphic-storytelling-campus-brussels-sint-lukas",
+    "fee": [
+      1181.4,
+      1181.4
+    ],
+    "feeNote": "2026/27 · Tariffa ordinaria SEE su 60 crediti, escluse eventuali spese di laboratorio.",
+    "feeUrl": "https://www.luca-arts.be/sites/default/files/2025-12/tuition_fee_26-27en.pdf#page=1",
+    "months": 12,
+    "credits": "60 ECTS"
+  },
+  {
+    "id": "comm",
+    "school": "naba",
+    "name": "Visual Design and Marketing Communication",
+    "title": "MA",
+    "disciplines": [
+      "Grafica",
+      "Identità visiva"
+    ],
+    "approach": [
+      "Commerciale",
+      "Professionale"
+    ],
+    "summary": "Si progettano sistemi di comunicazione per i marchi. Le esercitazioni mettono in relazione linguaggi visivi e contesti di consumo.",
+    "status": 3,
+    "reason": "La scheda consultata non chiarisce l’ammissione del DAPL06. Chiedere conferma alla segreteria.",
+    "url": "https://www.naba.it/en/postgraduate/communication-design-courses",
+    "fee": [
+      10550,
+      21850
+    ],
+    "feeNote": "Febbraio 2027 · Fasce UE per reddito prodotto in UE e residenza da almeno tre anni. Tassa regionale inclusa.",
+    "feeUrl": "https://www.naba.it/en/postgraduate-application/tuition-fee-scholarships-financial-aid",
+    "months": 24,
+    "credits": "120 CFA",
+    "degree": "Diploma accademico di secondo livello in Communication Design",
+    "mode": "In presenza · percorso inglese di febbraio 2027"
+  },
+  {
+    "id": "ixd",
+    "school": "ncad",
+    "name": "Interaction Design",
+    "title": "MA",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Professionale",
+      "Tecnico"
+    ],
+    "summary": "Si analizzano i bisogni degli utenti. Prototipi e prove di usabilità servono a valutare interfacce e sistemi interattivi.",
+    "status": 1,
+    "reason": "Va verificata la corrispondenza del voto al livello Honours richiesto.",
+    "url": "https://www.ncad.ie/files/download/MA_Interaction_Design_Prog_Spec.pdf#page=1",
+    "fee": [
+      8100,
+      8100
+    ],
+    "feeNote": "2025/26 · Importo storico, verificare gli aggiornamenti.",
+    "feeUrl": "https://www.ncad.ie/files/download/PG_Fee_Schedule_2025_26_Draft_2_20250619.pdf",
+    "months": 12,
+    "credits": "90 ECTS",
+    "grade": "Honours 2.2 o equivalente",
+    "issuer": "National University of Ireland · validazione UCD",
+    "issuerUrl": "https://www.ncad.ie/files/download/Academic_Affairs_Staff_Handbook.pdf#page=12"
+  },
+  {
+    "id": "did",
+    "school": "poli",
+    "name": "Digital and Interaction Design",
+    "title": "Laurea magistrale",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Tecnico",
+      "Interdisciplinare"
+    ],
+    "summary": "Si sviluppano artefatti digitali e fisici interattivi. La prototipazione mette in relazione tecnologie e comportamenti degli utenti.",
+    "status": 1,
+    "reason": "Confrontare il certificato degli esami con i 36 CFU richiesti nei settori CEAR-08/D e 09/IINF-05. Possibili integrazioni.",
+    "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/digital-and-interaction-design",
+    "fee": [
+      157.04,
+      3943.04
+    ],
+    "feeNote": "2026/27 · Piano standard 46–74 CFU, secondo ISEE.",
+    "feeUrl": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+    "months": 24,
+    "credits": "120 ECTS",
+    "grade": "25/30 per altri atenei italiani. Verificare applicabilità AFAM.",
+    "english": "Certificazione riconosciuta alla domanda"
+  },
+  {
+    "id": "pssd",
+    "school": "poli",
+    "name": "Product Service System Design",
+    "title": "Laurea magistrale",
+    "disciplines": [
+      "Design dei servizi",
+      "Design industriale e di prodotto"
+    ],
+    "approach": [
+      "Interdisciplinare",
+      "Professionale"
+    ],
+    "summary": "Si progettano sistemi che combinano prodotti ed esperienze di servizio. Il lavoro di gruppo collega bisogni delle persone e strategie di innovazione.",
+    "status": 0,
+    "reason": "Sono ammessi diplomi AFAM di primo livello in design e arti visive. La commissione valuta la preparazione.",
+    "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/product-service-system-design",
+    "fee": [
+      157.04,
+      3943.04
+    ],
+    "feeNote": "2026/27 · Piano standard 46–74 CFU, secondo ISEE.",
+    "feeUrl": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+    "months": 24,
+    "credits": "120 ECTS",
+    "grade": "25/30 per altri atenei italiani. Verificare applicabilità AFAM.",
+    "english": "Certificazione riconosciuta alla domanda"
+  },
+  {
+    "id": "srhd",
+    "school": "srh",
+    "name": "Social Design & Sustainable Innovation",
+    "title": "MA",
+    "disciplines": [
+      "Grafica",
+      "Design dei servizi"
+    ],
+    "approach": [
+      "Sociale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si sviluppano progetti di comunicazione per il cambiamento sociale. Il piano integra strategie d’impresa sostenibile e pratica creativa.",
+    "status": 0,
+    "reason": "Sono accettati titoli di primo ciclo di qualsiasi disciplina.",
+    "url": "https://www.srh-university.de/en/master/social-design-sustainable-innovation/v",
+    "fee": [
+      9960,
+      9960
+    ],
+    "feeNote": "830 €/mese, tariffe soggette a modifica dall’11 gennaio 2027. Iscrizione una tantum 750 €.",
+    "feeUrl": "https://www.srh-university.de/en/master/social-design-sustainable-innovation/v",
+    "months": 24,
+    "credits": "120 ECTS",
+    "once": 750,
+    "portfolio": "Progetti grafici, fotografie, illustrazioni o bozze che mostrino l’interesse per la comunicazione.",
+    "letter": "Richiesta",
+    "interview": "Richiesto",
+    "english": "Prova di conoscenza richiesta"
+  },
+  {
+    "id": "apd",
+    "school": "umea",
+    "name": "Advanced Product Design",
+    "title": "MFA",
+    "disciplines": [
+      "Design industriale e di prodotto"
+    ],
+    "approach": [
+      "Tecnico",
+      "Professionale"
+    ],
+    "summary": "Si progettano prodotti e soluzioni industriali. Le collaborazioni con aziende permettono di verificare le proposte rispetto a vincoli produttivi.",
+    "status": 1,
+    "reason": "Confrontare il certificato degli esami con i 60 ECTS obbligatori in design.",
+    "url": "https://www.umu.se/en/education/programmes/masters-programme-in-advanced-product-design/",
+    "months": 24,
+    "credits": "120 ECTS",
+    "english": "Equivalente a English 6 svedese",
+    "portfolio": "Richiesto, con istruzioni specifiche per il percorso."
+  },
+  {
+    "id": "csim",
+    "school": "upf",
+    "name": "Cognitive Systems and Interactive Media",
+    "title": "Máster universitario",
+    "disciplines": [
+      "Interaction design",
+      "Arti multimediali"
+    ],
+    "approach": [
+      "Di ricerca",
+      "Tecnico"
+    ],
+    "summary": "Si studiano i sistemi cognitivi per progettare media interattivi. Gli esperimenti verificano il funzionamento dei dispositivi con gli utenti.",
+    "status": 3,
+    "reason": "La scheda consultata non chiarisce l’ammissione del DAPL06. Chiedere conferma alla segreteria.",
+    "url": "https://www.upf.edu/en/web/csim/about-this-master",
+    "fee": [
+      1302,
+      1302
+    ],
+    "feeNote": "Retta UE pubblicata, anno tariffario da confermare.",
+    "feeUrl": "https://www.upf.edu/en/web/csim/about-this-master",
+    "months": 12,
+    "credits": "60 ECTS",
+    "mode": "In presenza · un anno a tempo pieno o due a tempo parziale"
+  },
+  {
+    "id": "ic",
+    "name": "Interface Cultures",
+    "school": "linz",
+    "title": "MA",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.kunstuni-linz.at/fileadmin/media/zentrale_verwaltung/studienplaene_und_anrechnungen/Studienplaene_aktuell/Studienplan_Master_IC_20260428.pdf",
+    "disciplines": [
+      "Arti multimediali",
+      "Interaction design"
+    ],
+    "approach": [
+      "Artistico",
+      "Sperimentale",
+      "Di ricerca"
+    ],
+    "summary": "Si progettano opere interattive nei laboratori sulle tecnologie delle interfacce. La tesi combina elaborato teorico e progetto pratico.",
+    "status": 0,
+    "reason": "È richiesto un primo ciclo senza vincoli disciplinari espliciti. La commissione valuta la preparazione artistica.",
+    "portfolio": "Inviare lavori artistici e curriculum prima del colloquio.",
+    "english": "Certificati o verifica orale",
+    "interview": "Discussione dei lavori presentati",
+    "feeUrl": "https://www.kunstuni-linz.at/en/studies/study-admission/tuition-fee",
+    "feeNote": "Esenzione UE entro i limiti di durata previsti. Importo del contributo studentesco da verificare."
+  },
+  {
+    "id": "design",
+    "name": "Master of Design",
+    "school": "aho",
+    "title": "MDes",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.aho.no/english/studies/programmes/master-of-design/",
+    "requirements": "https://www.aho.no/english/studies/programmes/master-of-design/admission/",
+    "disciplines": [
+      "Design dei servizi",
+      "Interaction design",
+      "Design industriale e di prodotto"
+    ],
+    "approach": [
+      "Interdisciplinare",
+      "Sociale",
+      "Professionale"
+    ],
+    "summary": "Si sviluppano prodotti, servizi o interazioni in studio. I progetti esplorano le conseguenze sociali e ambientali delle scelte di design.",
+    "status": 1,
+    "reason": "Confrontare il certificato degli esami con gli 80 ECTS richiesti in materie di design su 180 complessivi.",
+    "english": "Prova richiesta per candidati non nordici",
+    "portfolio": "Un PDF di massimo 15 MB, CV in prima pagina. Numero di progetti libero.",
+    "interview": "Possibile videocolloquio"
+  },
+  {
+    "id": "studio",
+    "name": "International Master in Design Strategy and Innovation in France – Le Studio France",
+    "school": "nantes",
+    "title": "Diplôme de design",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.lecolededesign.com/en/programs/masters-level-degree/international-design-strategy-studio-france",
+    "disciplines": [
+      "Design industriale e di prodotto",
+      "Progettazione degli spazi"
+    ],
+    "approach": [
+      "Professionale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si progettano soluzioni in un gruppo interculturale. Collaborazioni con imprese e istituzioni precedono il tirocinio e la tesi annuale. Prodotti e spazi sono ambiti di progetto, senza indirizzi separati.",
+    "status": 1,
+    "reason": "Richiesti tre anni di studi in design, 180 ECTS. Confrontare gli esami con la scuola, che può proporre un periodo integrativo.",
+    "english": "Tra le certificazioni accettate, Cambridge B2 First",
+    "application": "50 €",
+    "interview": "Online dopo il controllo dei documenti",
+    "fee": [
+      9005,
+      9005
+    ],
+    "feeNote": "2027/28 · 8.900 € annui UE più CVEC di circa 105 €. Candidature fino a luglio, termine preciso da verificare.",
+    "once": 50
+  },
+  {
+    "id": "course-delft",
+    "school": "delft",
+    "name": "Design for Interaction",
+    "title": "MSc",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Di ricerca",
+      "Sperimentale"
+    ],
+    "summary": "Si osserva come le persone usano prodotti e servizi, poi si progettano e valutano nuove interazioni.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.tudelft.nl/en/education/programmes/masters/dfi/msc-design-for-interaction",
+    "issuer": "Delft University of Technology"
+  },
+  {
+    "id": "course-twente",
+    "school": "twente",
+    "name": "Industrial Design Engineering",
+    "title": "MSc",
+    "disciplines": [
+      "Design industriale e di prodotto"
+    ],
+    "approach": [
+      "Tecnico",
+      "Professionale"
+    ],
+    "summary": "Si porta un prodotto dall’idea alle scelte tecniche di sviluppo e produzione.",
+    "status": 1,
+    "reason": "Il programma richiede una preparazione ingegneristica. Confrontare gli esami con i requisiti del BSc richiesto.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.utwente.nl/en/education/master/programmes/industrial-design-engineering/masters-structure/factsheet/"
+  },
+  {
+    "id": "course-kabk",
+    "school": "kabk",
+    "name": "Type and Media",
+    "title": "MA",
+    "disciplines": [
+      "Tipografia",
+      "Grafica"
+    ],
+    "approach": [
+      "Tecnico",
+      "Artistico"
+    ],
+    "summary": "Si disegnano caratteri per stampa e schermo, dal tratto manuale alla digitalizzazione e allo sviluppo degli strumenti.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 12,
+    "credits": "60 ECTS",
+    "url": "https://www.kabk.nl/en/programmes/master/type-and-media",
+    "issuer": "University of the Arts The Hague",
+    "mode": "Tempo pieno"
+  },
+  {
+    "id": "course-pzi",
+    "school": "pzi",
+    "name": "Fine Art and Design – Experimental Publishing",
+    "title": "MA",
+    "disciplines": [
+      "Editoria",
+      "Arti multimediali"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Di ricerca"
+    ],
+    "summary": "I progetti di pubblicazione combinano scrittura, codice e produzione di edizioni fisiche e digitali.",
+    "status": 3,
+    "reason": "È richiesto almeno un Bachelor. Verificare l’equivalenza del diploma AFAM con l’ufficio ammissioni.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.rotterdamuas.com/programmes/master/experimental-publishing/",
+    "issuer": "Rotterdam University of Applied Sciences",
+    "requirements": "https://www.pzwart.nl/experimental-publishing/apply/",
+    "fee": [
+      2694,
+      2694
+    ],
+    "feeNote": "Importo UE/SEE riportato dalla scuola. Anno tariffario da confermare.",
+    "english": "TOEFL, IELTS o CAE secondo le condizioni del bando.",
+    "interview": "Possibile dopo la valutazione dei documenti.",
+    "portfolio": "Selezione dei lavori e curriculum.",
+    "letter": "Massimo 750 parole."
+  },
+  {
+    "id": "course-st",
+    "school": "st",
+    "name": "Master of Visual Arts – Technological Context",
+    "title": "MA",
+    "disciplines": [
+      "Arti multimediali"
+    ],
+    "approach": [
+      "Artistico",
+      "Sperimentale"
+    ],
+    "summary": "Nel percorso tecnologico si sviluppa un’opera con media digitali, affiancando workshop tecnici e revisioni del progetto.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 12,
+    "credits": "60 ECTS",
+    "url": "https://www.sintlucasantwerpen.be/en/get-to-know-our-study-programmes/master-of-visual-arts/",
+    "issuer": "KdG University of Applied Sciences and Arts",
+    "mode": "Percorso in inglese"
+  },
+  {
+    "id": "course-aal",
+    "school": "aal",
+    "name": "Service Systems Design",
+    "title": "MSc",
+    "disciplines": [
+      "Design dei servizi",
+      "Interaction design"
+    ],
+    "approach": [
+      "Sociale",
+      "Interdisciplinare"
+    ],
+    "summary": "Si studiano le relazioni fra utenti, organizzazioni e tecnologia e si progettano sistemi di servizio in gruppo.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.en.aau.dk/education/master/service-systems-design",
+    "issuer": "Aalborg University",
+    "fee": [
+      0,
+      0
+    ],
+    "feeUrl": "https://www.en.aau.dk/education/apply/master/non-eu-applicants",
+    "feeNote": "Esenzione dalla retta per studenti UE e SEE."
+  },
+  {
+    "id": "course-goth",
+    "school": "goth",
+    "name": "Design with Specialisation in Embedded Design",
+    "title": "MFA",
+    "disciplines": [
+      "Design dei servizi"
+    ],
+    "approach": [
+      "Sociale",
+      "Di ricerca"
+    ],
+    "summary": "Si lavora all’interno di organizzazioni usando workshop e progetti collaborativi per trasformare pratiche e servizi.",
+    "status": 1,
+    "reason": "Serve un primo ciclo in design di 180 crediti o equivalente. Documentare la pertinenza degli esami.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.gu.se/en/study-gothenburg/mfa-in-design-with-specialisation-in-embedded-design-k2emd",
+    "issuer": "University of Gothenburg",
+    "english": "English 6 o equivalente",
+    "portfolio": "Richiesto secondo le istruzioni HDK-Valand.",
+    "fee": [
+      0,
+      0
+    ],
+    "feeUrl": "https://www.universityadmissions.se/en/find-out-more/for-our-eu-visitors/",
+    "feeNote": "Esenzione da retta e tassa di domanda per cittadini UE con cittadinanza documentata.",
+    "application": "0 € per cittadini UE"
+  },
+  {
+    "id": "course-lund",
+    "school": "lund",
+    "name": "Industrial Design",
+    "title": "MFA",
+    "disciplines": [
+      "Design industriale e di prodotto"
+    ],
+    "approach": [
+      "Artistico",
+      "Professionale"
+    ],
+    "summary": "I laboratori affrontano la forma degli oggetti e il loro impiego in sistemi più ampi attraverso modelli e prototipi.",
+    "status": 1,
+    "reason": "È richiesto un titolo pertinente. L’ammissione valuta i progetti di design presentati.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.lunduniversity.lu.se/study/industrial-design-masters-programme-TAIDE",
+    "portfolio": "Digitale, massimo 5 progetti. Per ciascuno allegare la scheda richiesta. Includere il CV.",
+    "letter": "Richiesta",
+    "fee": [
+      0,
+      0
+    ],
+    "feeUrl": "https://www.universityadmissions.se/en/find-out-more/for-our-eu-visitors/",
+    "feeNote": "Esenzione da retta e tassa di domanda per cittadini UE con cittadinanza documentata.",
+    "application": "0 € per cittadini UE"
+  },
+  {
+    "id": "course-malmo",
+    "school": "malmo",
+    "name": "Interaction Design, Master's Programme (Two-Year)",
+    "title": "MSc",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Di ricerca"
+    ],
+    "summary": "Si esplorano interazioni digitali attraverso prototipi, esperimenti e valutazioni con gli utenti.",
+    "status": 0,
+    "reason": "Il bando include esplicitamente le belle arti fra gli ambiti ammessi per il titolo di primo ciclo.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://mau.se/en/study-education/programme/taind/",
+    "english": "English 6 o equivalente",
+    "portfolio": "Richiesti esempi di lavoro insieme ai documenti.",
+    "fee": [
+      0,
+      0
+    ],
+    "feeUrl": "https://www.universityadmissions.se/en/find-out-more/for-our-eu-visitors/",
+    "feeNote": "Esenzione da retta e tassa di domanda per cittadini UE con cittadinanza documentata.",
+    "application": "0 € per cittadini UE"
+  },
+  {
+    "id": "course-boras",
+    "school": "boras",
+    "name": "Textile and Fashion Design – Fashion Design",
+    "title": "MFA",
+    "disciplines": [
+      "Moda",
+      "Tessuti e accessori"
+    ],
+    "approach": [
+      "Artistico",
+      "Sperimentale"
+    ],
+    "summary": "Si sperimentano materiali e costruzioni dell’abito. La ricerca di laboratorio guida una collezione personale.",
+    "status": 1,
+    "reason": "Richiesti 180 crediti in design o equivalenti, capacità sperimentale e riflessione critica.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.hb.se/en/international-student/program/programmes/master-programme-in-textile-and-fashion-design-specialisation-in-fashion-design/",
+    "issuer": "University of Borås",
+    "portfolio": "Includere esempi di lavoro, progetto di candidatura e curriculum.",
+    "interview": "Previsto nella selezione",
+    "english": "English 6 o equivalente",
+    "fee": [
+      0,
+      0
+    ],
+    "feeUrl": "https://www.universityadmissions.se/en/find-out-more/for-our-eu-visitors/",
+    "feeNote": "Esenzione da retta e tassa di domanda per cittadini UE con cittadinanza documentata.",
+    "application": "0 € per cittadini UE"
+  },
+  {
+    "id": "course-kth",
+    "school": "kth",
+    "name": "Interactive Media Technology",
+    "title": "MSc",
+    "disciplines": [
+      "Interaction design",
+      "Arti multimediali"
+    ],
+    "approach": [
+      "Tecnico",
+      "Di ricerca"
+    ],
+    "summary": "Si progettano e valutano tecnologie interattive. Visite e tesi con le imprese mettono alla prova le soluzioni realizzate.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.kth.se/en/studies/master/interactive-media-technology",
+    "fee": [
+      0,
+      0
+    ],
+    "feeUrl": "https://www.universityadmissions.se/en/find-out-more/for-our-eu-visitors/",
+    "feeNote": "Esenzione da retta e tassa di domanda per cittadini UE con cittadinanza documentata.",
+    "application": "0 € per cittadini UE"
+  },
+  {
+    "id": "course-chalmers",
+    "school": "chalmers",
+    "name": "Human-Centred Design and Engineering – Interaction Design",
+    "title": "MSc",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Tecnico",
+      "Interdisciplinare"
+    ],
+    "summary": "La specializzazione si concentra sull’uso di software, servizi e prodotti, con prototipi e prove di comprensibilità.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.chalmers.se/en/education/find-masters-programme/specialisations/human-centred-design-and-engineering-interaction-design/",
+    "fee": [
+      0,
+      0
+    ],
+    "feeUrl": "https://www.universityadmissions.se/en/find-out-more/for-our-eu-visitors/",
+    "feeNote": "Esenzione da retta e tassa di domanda per cittadini UE con cittadinanza documentata.",
+    "application": "0 € per cittadini UE"
+  },
+  {
+    "id": "course-dess",
+    "school": "dess",
+    "name": "Integrated Design",
+    "title": "MA",
+    "disciplines": [
+      "Grafica",
+      "Design industriale e di prodotto",
+      "Progettazione degli spazi",
+      "Arti multimediali"
+    ],
+    "approach": [
+      "Interdisciplinare",
+      "Sperimentale"
+    ],
+    "summary": "Si sviluppano progetti che intrecciano comunicazione, oggetti, spazi e media digitali, con il contributo di artisti ospiti.",
+    "status": 1,
+    "reason": "Sono ammessi 180 ECTS anche in arte, ma servono 12 mesi di esperienza professionale pertinente dopo il titolo.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.hs-anhalt.de/studiengaenge/mid",
+    "fee": [
+      2245.6,
+      2245.6
+    ],
+    "feeNote": "Due semestri da 800 € più 322,80 € di contributi ciascuno. Verificare l’aggiornamento annuale.",
+    "english": "C1, IELTS 7.0 o TOEFL iBT 100. Ammesso anche un titolo conseguito in inglese.",
+    "portfolio": "Portfolio professionale valutato da una commissione."
+  },
+  {
+    "id": "course-ham",
+    "school": "ham",
+    "name": "Visual & Experience Design",
+    "title": "MA",
+    "disciplines": [
+      "Grafica",
+      "UX/UI"
+    ],
+    "approach": [
+      "Professionale",
+      "Tecnico"
+    ],
+    "summary": "Il lavoro su prototipi di interfaccia combina composizione visiva e analisi dell’esperienza digitale.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.ue-germany.com/programmes/master/visual-and-experience-design",
+    "mode": "Potsdam · versione da 120 ECTS. La scuola offre anche percorsi da 60 e 90 ECTS.",
+    "feeNote": "La scuola indica un prezzo da 8.158 € annui. Costo del percorso da 120 ECTS da confermare."
+  },
+  {
+    "id": "course-rhein",
+    "school": "rhein",
+    "name": "Design and Interaction",
+    "title": "MA",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Tecnico"
+    ],
+    "summary": "Nei primi due semestri si sviluppano progetti proposti dai docenti o dagli studenti. La tesi approfondisce un’interazione digitale.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 18,
+    "credits": "90 ECTS",
+    "url": "https://www.hochschule-rhein-waal.de/en/design-and-interaction-ma"
+  },
+  {
+    "id": "course-koln",
+    "school": "koln",
+    "name": "Integrated Design Research – Integrated Design",
+    "title": "MA",
+    "disciplines": [
+      "Progettazione degli spazi",
+      "Grafica"
+    ],
+    "approach": [
+      "Di ricerca",
+      "Sociale"
+    ],
+    "summary": "Nei gruppi di ricerca si esplorano le trasformazioni dello spazio urbano o la cultura visiva attraverso progetti e una tesi.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://kisd.de/en/application/ma-integrated-design/study-course-and-course-selection/",
+    "issuer": "TH Köln"
+  },
+  {
+    "id": "course-tcd",
+    "school": "tcd",
+    "name": "Interactive Digital Media",
+    "title": "MSc",
+    "disciplines": [
+      "Arti multimediali",
+      "Interaction design"
+    ],
+    "approach": [
+      "Tecnico",
+      "Interdisciplinare"
+    ],
+    "summary": "Si sviluppano applicazioni multimediali combinando programmazione, linguaggi visivi e tecnologie interattive.",
+    "status": 1,
+    "reason": "Le arti sono ammesse. Verificare la conversione del voto o documentare esperienza creativa e professionale.",
+    "months": 12,
+    "credits": "90 ECTS",
+    "url": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/",
+    "grade": "2.1 (60–69%) o superiore, salvo deroghe per esperienza.",
+    "portfolio": "Progetti multimediali o interattivi che mostrino competenze digitali e creative.",
+    "english": "Band B di Trinity",
+    "mode": "Tempo pieno"
+  },
+  {
+    "id": "course-ul",
+    "school": "ul",
+    "name": "Interaction and Experience Design",
+    "title": "MA / MSc",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Artistico",
+      "Tecnico"
+    ],
+    "summary": "Si progettano esperienze digitali combinando pratiche creative e tecnologie interattive. Si può scegliere il titolo MA oppure MSc.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 12,
+    "credits": "Da verificare",
+    "url": "https://www.ul.ie/study/postgraduate/interaction-and-experience-design-ma-or-msc",
+    "fee": [
+      8500,
+      8500
+    ],
+    "feeNote": "Importo annuo UE indicato dall’ateneo. Verificare l’anno di validità.",
+    "mode": "Tempo pieno"
+  },
+  {
+    "id": "course-pt",
+    "school": "pt",
+    "name": "Creative Computing and Artificial Intelligence",
+    "title": "Mestrado",
+    "disciplines": [
+      "Arti multimediali",
+      "Interaction design"
+    ],
+    "approach": [
+      "Sperimentale",
+      "Tecnico"
+    ],
+    "summary": "Si traducono idee artistiche in prototipi interattivi mediante programmazione creativa e intelligenza artificiale.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.iade.europeia.pt/en/masters-degrees/master-creative-computing-artificial-intelligence/",
+    "mode": "Orario post-lavorativo · inizio settembre 2027",
+    "issuer": "Universidade Europeia"
+  },
+  {
+    "id": "course-fh",
+    "school": "fh",
+    "name": "Interaction Design",
+    "title": "MA",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI",
+      "Design dei servizi"
+    ],
+    "approach": [
+      "Professionale",
+      "Tecnico"
+    ],
+    "summary": "I progetti con imprese esplorano il funzionamento di interfacce fisiche e digitali e il loro ruolo nei servizi.",
+    "status": 3,
+    "reason": "Verificare con la segreteria se il diploma AFAM è riconosciuto e se sono necessari esami specifici.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.fh-joanneum.at/interaction-design/master/en/",
+    "mode": "Orario compatibile con il lavoro"
+  },
+  {
+    "id": "course-salz2",
+    "school": "salz2",
+    "name": "Human-Computer Interaction",
+    "title": "MSc",
+    "disciplines": [
+      "Interaction design",
+      "UX/UI"
+    ],
+    "approach": [
+      "Di ricerca",
+      "Interdisciplinare"
+    ],
+    "summary": "Si combinano metodi di ricerca sulle persone e sviluppo di interfacce per risolvere problemi di interazione.",
+    "status": 1,
+    "reason": "Serve una laurea affine o equivalente. Confrontare gli esami con i requisiti del programma congiunto.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.plus.ac.at/studium/studienangebot/masterstudien/human-computer-interaction/?lang=en",
+    "issuer": "Universität Salzburg e FH Salzburg"
+  },
+  {
+    "id": "course-luxe",
+    "school": "luxe",
+    "name": "Master in Architecture",
+    "title": "Master in Architecture",
+    "disciplines": [
+      "Progettazione degli spazi"
+    ],
+    "approach": [
+      "Sociale",
+      "Di ricerca"
+    ],
+    "summary": "Lo studio di progetto esamina lo spazio pubblico dalla scala della strada al territorio, con modelli e disegni per la transizione ecologica.",
+    "status": 2,
+    "reason": "Il requisito è un Bachelor in architettura di 180 ECTS o un titolo equivalente in architettura. Il DAPL06 non è un titolo di architettura.",
+    "months": 24,
+    "credits": "120 ECTS",
+    "url": "https://www.uni.lu/fhse-en/study-programs/master-in-architecture/",
+    "requirements": "https://www.uni.lu/fhse-en/study-programs/master-in-architecture/admissions/",
+    "english": "B2",
+    "portfolio": "Indicare contesto, ruolo e contributo personale per ogni progetto.",
+    "fee": [
+      800,
+      800
+    ],
+    "feeNote": "Ciclo 2026 · 400 € per ciascuno dei quattro semestri. Verificare la tariffa 2027.",
+    "mode": "Campus Belval · tempo pieno, possibile status a tempo parziale"
+  }
+]

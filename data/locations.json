@@ -1,0 +1,251 @@
+[
+  {
+    "id": "es",
+    "city": "Espoo",
+    "country": "FIN",
+    "lat": 60.18,
+    "lng": 24.83,
+    "living": [
+      800,
+      1300
+    ],
+    "note": "Stima per la regione della capitale, 2026. La ripartizione delle spese va verificata.",
+    "url": "https://www.aalto.fi/sites/default/files/2026-03/Certificate-of-required-funds_2026.pdf"
+  },
+  {
+    "id": "we",
+    "city": "Weimar",
+    "country": "DEU",
+    "lat": 50.98,
+    "lng": 11.33
+  },
+  {
+    "id": "ei",
+    "city": "Eindhoven",
+    "country": "NLD",
+    "lat": 51.44,
+    "lng": 5.48,
+    "living": [
+      1737,
+      1737
+    ],
+    "note": "Affitto e utenze 635 €, alimentazione, abiti e servizi 453 €, materiali 343 €, trasporti 67 €, altro 239 €.",
+    "url": "https://www.designacademy.nl/page/487/tuition-fees-and-living-expenses"
+  },
+  {
+    "id": "ko",
+    "city": "Kolding",
+    "country": "DNK",
+    "lat": 55.49,
+    "lng": 9.47
+  },
+  {
+    "id": "st",
+    "city": "Stoccolma",
+    "country": "SWE",
+    "lat": 59.33,
+    "lng": 18.07
+  },
+  {
+    "id": "br",
+    "city": "Bruxelles",
+    "country": "BEL",
+    "lat": 50.85,
+    "lng": 4.35
+  },
+  {
+    "id": "mi",
+    "city": "Milano",
+    "country": "ITA",
+    "lat": 45.46,
+    "lng": 9.19
+  },
+  {
+    "id": "du",
+    "city": "Dublino",
+    "country": "IRL",
+    "lat": 53.35,
+    "lng": -6.26
+  },
+  {
+    "id": "be",
+    "city": "Berlino",
+    "country": "DEU",
+    "lat": 52.52,
+    "lng": 13.4,
+    "living": [
+      900,
+      1000
+    ],
+    "note": "Budget minimo indicativo di SRH per alloggio, trasporti, tempo libero e altre spese. Verificare assicurazione, vitto e materiali.",
+    "url": "https://www.srh-university.de/fileadmin/Hochschule_Berlin/International_Office/Web_Bildern/Freemover_at_campus_Berlin__Heidelberg__Hamburg___Dresden__1_.pdf#page=6"
+  },
+  {
+    "id": "um",
+    "city": "Umeå",
+    "country": "SWE",
+    "lat": 63.83,
+    "lng": 20.26
+  },
+  {
+    "id": "ba",
+    "city": "Barcellona",
+    "country": "ESP",
+    "lat": 41.39,
+    "lng": 2.17
+  },
+  {
+    "id": "li",
+    "city": "Linz",
+    "country": "AUT",
+    "lat": 48.3,
+    "lng": 14.29
+  },
+  {
+    "id": "os",
+    "city": "Oslo",
+    "country": "NOR",
+    "lat": 59.91,
+    "lng": 10.75
+  },
+  {
+    "id": "na",
+    "city": "Nantes",
+    "country": "FRA",
+    "lat": 47.22,
+    "lng": -1.55
+  },
+  {
+    "id": "loc-delft",
+    "city": "Delft",
+    "country": "NLD",
+    "lat": 52.01,
+    "lng": 4.36
+  },
+  {
+    "id": "loc-twente",
+    "city": "Enschede",
+    "country": "NLD",
+    "lat": 52.24,
+    "lng": 6.85
+  },
+  {
+    "id": "loc-kabk",
+    "city": "L’Aia",
+    "country": "NLD",
+    "lat": 52.08,
+    "lng": 4.32
+  },
+  {
+    "id": "loc-pzi",
+    "city": "Rotterdam",
+    "country": "NLD",
+    "lat": 51.92,
+    "lng": 4.48
+  },
+  {
+    "id": "loc-st",
+    "city": "Anversa",
+    "country": "BEL",
+    "lat": 51.2,
+    "lng": 4.4
+  },
+  {
+    "id": "loc-aal",
+    "city": "Copenaghen",
+    "country": "DNK",
+    "lat": 55.65,
+    "lng": 12.54
+  },
+  {
+    "id": "loc-goth",
+    "city": "Göteborg",
+    "country": "SWE",
+    "lat": 57.7,
+    "lng": 11.97
+  },
+  {
+    "id": "loc-lund",
+    "city": "Lund",
+    "country": "SWE",
+    "lat": 55.71,
+    "lng": 13.21
+  },
+  {
+    "id": "loc-malmo",
+    "city": "Malmö",
+    "country": "SWE",
+    "lat": 55.61,
+    "lng": 13
+  },
+  {
+    "id": "loc-boras",
+    "city": "Borås",
+    "country": "SWE",
+    "lat": 57.72,
+    "lng": 12.94
+  },
+  {
+    "id": "loc-dess",
+    "city": "Dessau",
+    "country": "DEU",
+    "lat": 51.84,
+    "lng": 12.23
+  },
+  {
+    "id": "loc-ham",
+    "city": "Potsdam",
+    "country": "DEU",
+    "lat": 52.39,
+    "lng": 13.13
+  },
+  {
+    "id": "loc-rhein",
+    "city": "Kamp-Lintfort",
+    "country": "DEU",
+    "lat": 51.5,
+    "lng": 6.54
+  },
+  {
+    "id": "loc-koln",
+    "city": "Colonia",
+    "country": "DEU",
+    "lat": 50.93,
+    "lng": 6.96
+  },
+  {
+    "id": "loc-ul",
+    "city": "Limerick",
+    "country": "IRL",
+    "lat": 52.67,
+    "lng": -8.57
+  },
+  {
+    "id": "loc-pt",
+    "city": "Lisbona",
+    "country": "PRT",
+    "lat": 38.71,
+    "lng": -9.15
+  },
+  {
+    "id": "loc-fh",
+    "city": "Graz",
+    "country": "AUT",
+    "lat": 47.07,
+    "lng": 15.41
+  },
+  {
+    "id": "loc-salz2",
+    "city": "Salisburgo",
+    "country": "AUT",
+    "lat": 47.8,
+    "lng": 13.04
+  },
+  {
+    "id": "loc-luxe",
+    "city": "Esch-sur-Alzette",
+    "country": "LUX",
+    "lat": 49.5,
+    "lng": 5.95
+  }
+]

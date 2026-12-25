@@ -1,0 +1,354 @@
+[
+  {
+    "course": "vcd",
+    "year": 2027,
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "events": [
+      {
+        "date": "2026-12-07",
+        "type": "Apertura",
+        "time": "09:00 UTC+2"
+      },
+      {
+        "date": "2027-01-05",
+        "type": "Domanda",
+        "time": "23:59 UTC+2"
+      },
+      {
+        "date": "2027-01-12",
+        "type": "Portfolio e documenti",
+        "time": "23:59 UTC+2"
+      },
+      {
+        "date": "2027-03-30",
+        "type": "Esiti"
+      }
+    ]
+  },
+  {
+    "course": "coid",
+    "year": 2027,
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "events": [
+      {
+        "date": "2026-12-07",
+        "type": "Apertura",
+        "time": "09:00 UTC+2"
+      },
+      {
+        "date": "2027-01-05",
+        "type": "Domanda",
+        "time": "23:59 UTC+2"
+      },
+      {
+        "date": "2027-01-12",
+        "type": "Portfolio e documenti",
+        "time": "23:59 UTC+2"
+      },
+      {
+        "date": "2027-03-30",
+        "type": "Esiti"
+      }
+    ]
+  },
+  {
+    "course": "vc",
+    "year": 2027,
+    "url": "https://www.konstfack.se/en/Education/Masters-Degree-Programmes/Visual-Communication/",
+    "events": [
+      {
+        "date": "2026-12-01",
+        "type": "Apertura"
+      },
+      {
+        "date": "2027-01-15",
+        "type": "Domanda e portfolio"
+      },
+      {
+        "date": "2027-02-01",
+        "type": "Documenti"
+      },
+      {
+        "date": "2027-04-01",
+        "type": "Esiti"
+      },
+      {
+        "date": "2027-08-30",
+        "type": "Inizio lezioni"
+      }
+    ]
+  },
+  {
+    "course": "craft",
+    "year": 2027,
+    "url": "https://www.konstfack.se/en/Education/Masters-Degree-Programmes/CRAFT/Textiles/",
+    "events": [
+      {
+        "date": "2026-12-01",
+        "type": "Apertura"
+      },
+      {
+        "date": "2027-01-15",
+        "type": "Domanda e portfolio"
+      },
+      {
+        "date": "2027-02-01",
+        "type": "Documenti"
+      },
+      {
+        "date": "2027-04-01",
+        "type": "Esiti"
+      },
+      {
+        "date": "2027-08-30",
+        "type": "Inizio lezioni"
+      }
+    ]
+  },
+  {
+    "course": "apd",
+    "year": 2027,
+    "url": "https://www.umu.se/en/education/programmes/masters-programme-in-advanced-product-design/",
+    "events": [
+      {
+        "date": "2027-01-15",
+        "type": "Domanda"
+      }
+    ]
+  },
+  {
+    "course": "mad",
+    "year": 2027,
+    "url": "https://www.uni-weimar.de/en/studies/degree-programmes/media-art-and-design-mfa/",
+    "events": [
+      {
+        "date": "2027-03-31",
+        "type": "Domanda"
+      }
+    ]
+  },
+  {
+    "course": "csim",
+    "year": 2027,
+    "url": "https://www.upf.edu/en/web/masters/calendari-de-preinscripcio",
+    "events": [
+      {
+        "date": "2026-11-25",
+        "type": "Apertura",
+        "time": null,
+        "round": 1
+      },
+      {
+        "date": "2027-01-12",
+        "type": "Domanda",
+        "time": null,
+        "round": 1
+      },
+      {
+        "date": "2027-01-13",
+        "type": "Apertura",
+        "time": null,
+        "round": 2
+      },
+      {
+        "date": "2027-02-10",
+        "type": "Esiti",
+        "time": null,
+        "round": 1
+      },
+      {
+        "date": "2027-02-28",
+        "type": "Domanda",
+        "time": null,
+        "round": 2
+      },
+      {
+        "date": "2027-03-01",
+        "type": "Apertura",
+        "time": null,
+        "round": 3
+      },
+      {
+        "date": "2027-04-06",
+        "type": "Esiti",
+        "time": null,
+        "round": 2
+      },
+      {
+        "date": "2027-04-17",
+        "type": "Domanda",
+        "time": null,
+        "round": 3
+      },
+      {
+        "date": "2027-05-20",
+        "type": "Esiti",
+        "time": null,
+        "round": 3
+      }
+    ]
+  },
+  {
+    "course": "design",
+    "year": 2027,
+    "url": "https://www.aho.no/english/studies/programmes/master-of-design/admission/",
+    "events": [
+      {
+        "date": "2026-12-05",
+        "type": "Apertura"
+      },
+      {
+        "date": "2027-02-01",
+        "type": "Domanda"
+      },
+      {
+        "date": "2027-02-05",
+        "type": "Portfolio e documenti"
+      }
+    ]
+  },
+  {
+    "course": "studio",
+    "year": 2027,
+    "url": "https://www.lecolededesign.com/en/programs/masters-level-degree/international-design-strategy-studio-france",
+    "events": [
+      {
+        "date": "2026-10-12",
+        "type": "Apertura"
+      },
+      {
+        "date": "2027-01-15",
+        "type": "Borsa di studio",
+        "round": 1
+      },
+      {
+        "date": "2027-03-15",
+        "type": "Borsa di studio",
+        "round": 2
+      },
+      {
+        "date": "2027-05-15",
+        "type": "Borsa di studio",
+        "round": 3
+      }
+    ]
+  },
+  {
+    "course": "course-lund",
+    "year": 2027,
+    "url": "https://www.lunduniversity.lu.se/study/industrial-design-masters-programme-TAIDE",
+    "events": [
+      {
+        "date": "2027-01-15",
+        "type": "Domanda"
+      },
+      {
+        "date": "2027-02-01",
+        "type": "Portfolio",
+        "time": "23:59 CET"
+      }
+    ]
+  },
+  {
+    "course": "course-boras",
+    "year": 2027,
+    "url": "https://www.hb.se/en/international-student/program/programmes/master-programme-in-textile-and-fashion-design-specialisation-in-fashion-design/",
+    "events": [
+      {
+        "date": "2027-01-20",
+        "type": "Apertura"
+      },
+      {
+        "date": "2027-03-01",
+        "type": "Domanda"
+      },
+      {
+        "date": "2027-08-30",
+        "type": "Inizio lezioni"
+      }
+    ]
+  },
+  {
+    "course": "course-malmo",
+    "year": 2027,
+    "url": "https://mau.se/en/study-education/programme/taind/",
+    "events": [
+      {
+        "date": "2027-01-15",
+        "type": "Domanda"
+      },
+      {
+        "date": "2027-08-30",
+        "type": "Inizio lezioni"
+      }
+    ]
+  },
+  {
+    "course": "course-pzi",
+    "year": 2027,
+    "url": "https://www.pzwart.nl/experimental-publishing/apply/",
+    "events": [
+      {
+        "date": "2026-10-01",
+        "type": "Apertura"
+      },
+      {
+        "date": "2027-02-15",
+        "type": "Priorità UE"
+      },
+      {
+        "date": "2027-05-17",
+        "type": "Domanda"
+      }
+    ]
+  },
+  {
+    "course": "course-kth",
+    "year": 2027,
+    "url": "https://www.kth.se/en/studies/master/interactive-media-technology",
+    "events": [
+      {
+        "date": "2026-10-16",
+        "type": "Apertura"
+      },
+      {
+        "date": "2027-01-15",
+        "type": "Domanda"
+      },
+      {
+        "date": "2027-02-01",
+        "type": "Documenti"
+      },
+      {
+        "date": "2027-04-01",
+        "type": "Esiti"
+      }
+    ]
+  },
+  {
+    "course": "course-chalmers",
+    "year": 2027,
+    "url": "https://www.chalmers.se/en/education/find-masters-programme/specialisations/human-centred-design-and-engineering-interaction-design/",
+    "events": [
+      {
+        "date": "2026-10-16",
+        "type": "Apertura"
+      },
+      {
+        "date": "2027-01-15",
+        "type": "Domanda"
+      }
+    ]
+  },
+  {
+    "course": "course-tcd",
+    "year": 2027,
+    "url": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/",
+    "events": [
+      {
+        "date": "2027-07-31",
+        "type": "Domanda"
+      }
+    ]
+  }
+]

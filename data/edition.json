@@ -1,0 +1,30 @@
+{
+  "year": 2027,
+  "checked": "2026-12-25",
+  "reviews": {
+    "AUT": [
+      "Social Design a Vienna · lingue tedesco e inglese, percorso da confermare",
+      "https://dieangewandte.at/socialdesign_en"
+    ],
+    "ESP": [
+      "Elisava · escluso il master interdisciplinare perché solo parte delle lezioni è in inglese",
+      "https://www.elisava.net/en/masters/university-master-in-design/"
+    ],
+    "PRT": [
+      "Universidade de Lisboa · Interaction Design escluso per lingua portoghese",
+      "https://www.ulisboa.pt/en/curso/mestrado/interaction-design"
+    ],
+    "NOR": [
+      "NTNU · escluso Design of Services, Technology and Interaction perché richiede il norvegese. La verifica di Oslo National Academy of the Arts resta aperta.",
+      "https://www.ntnu.edu/studies/mdts"
+    ],
+    "FRA": [
+      "Institut Français de la Mode · verificare le lezioni obbligatorie di francese",
+      "https://www.ifmparis.fr/en/programs/degree-certificate/master-of-arts-in-fashion-design"
+    ],
+    "LUX": [
+      "Université du Luxembourg · inclusa per i laboratori di progettazione dello spazio urbano a Belval. Il titolo di accesso richiesto è in architettura.",
+      "https://www.uni.lu/fhse-en/study-programs/master-in-architecture/programme/"
+    ]
+  }
+}

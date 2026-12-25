@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlante del design · Corsi in Europa</title>
+<link rel="stylesheet" href="style.css">
+<script async src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" id="leaflet"></script>
+</head>
+<body>
+<header>
+<a href="#mappa" class="brand" data-view="Mappa"><svg viewBox="0 0 40 38" aria-hidden="true"><path fill="#5545e9" d="M1 34 14 4h11L12 34Z"/><path fill="#988cff" d="m25 4 14 30H28l-8.5-18Z"/><circle fill="#5545e9" cx="20" cy="30" r="4.5"/></svg>Atlante del design</a>
+<nav aria-label="Principale"></nav><button id="share" aria-label="Condividi ricerca"></button>
+</header>
+<section id="toolbar" aria-label="Ricerca e filtri">
+<label class="search"><span id="lens"></span><input id="query" type="search" aria-label="Cerca scuole, città o corsi" placeholder="Cerca scuole, città o corsi…"></label>
+<div id="filters"></div>
+</section>
+<main>
+<section id="atlas" aria-label="Mappa delle scuole">
+<div id="map" tabindex="0" aria-label="Mappa interattiva. Usa frecce e tasti più o meno."></div>
+<div id="drawing"><svg id="land" aria-hidden="true"></svg><div id="pins"></div></div>
+<label id="layers" class="floating"></label>
+<div id="controls"></div>
+<div id="legend" class="floating"></div>
+<small id="attribution"><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">© Natural Earth</a> · <a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a></small>
+</section>
+<section id="panel" tabindex="-1"></section>
+</main>
+<aside id="popover" hidden aria-label="Opzioni di ricerca"></aside>
+<dialog id="copy"><h2>Condividi ricerca</h2><p id="shareHint">Copia il link per ritrovare filtri e confronto.</p><input readonly aria-label="Link della ricerca"><div class="row"><button id="copyLink" class="primary">Copia link</button><button id="export" hidden>Salva ricerca HTML</button></div><form method="dialog"><button>Chiudi</button></form></dialog>
+<div id="toast" role="status"></div>
+<script src="catalog.js"></script><script src="model.js"></script><script src="map.js"></script><script src="app.js"></script>
+</body></html>

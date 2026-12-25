@@ -1,0 +1,992 @@
+[
+  {
+    "id": "aalto",
+    "name": "Aalto University",
+    "location": "es",
+    "type": "Pubblica",
+    "url": "https://www.aalto.fi/en",
+    "description": "Nel campus di Otaniemi la scuola di arti, design e architettura integra ricerca, pratica di laboratorio e collaborazioni industriali.",
+    "show": "https://www.aalto.fi/en/aalto-arts-grad-show-2026",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.aalto.fi/en/a-sign-of-change",
+        "note": "Ateneo · 117 nazionalità fra gli studenti, metà del personale docente e di ricerca dall’estero."
+      },
+      {
+        "score": 5,
+        "url": "https://www.aalto.fi/en/study-options/visual-communication-design-master-of-arts-art-and-design",
+        "note": "Corsi in inglese censiti · Visual Communication Design e Collaborative and Industrial Design",
+        "more": "https://www.aalto.fi/en/study-options/collaborative-and-industrial-design-master-of-arts-art-and-design"
+      },
+      {
+        "score": 5,
+        "url": "https://www.aalto.fi/en/collaboration/international-academic-collaboration",
+        "note": "Ateneo · oltre 400 partner per gli scambi."
+      },
+      null
+    ]
+  },
+  {
+    "id": "bau",
+    "name": "Bauhaus-Universität Weimar",
+    "location": "we",
+    "type": "Pubblica",
+    "url": "https://www.uni-weimar.de/en/",
+    "description": "La facoltà di arte e design riunisce pratiche artistiche, tecnologie digitali e sperimentazione sui media.",
+    "works": "https://www.uni-weimar.de/en/news/calendar/summaery/",
+    "international": [
+      {
+        "score": 4,
+        "url": "https://www.uni-weimar.de/de/aktuell/news/newsroom/hintergrundinformationen-zur-universitaet/",
+        "note": "Ateneo · circa il 32% degli studenti è internazionale."
+      },
+      {
+        "score": 3,
+        "url": "https://www.uni-weimar.de/en/studies/degree-programmes/media-art-and-design-mfa/",
+        "note": "Percorso in inglese · Media Art and Design – Interface Design"
+      },
+      {
+        "score": 3,
+        "url": "https://www.uni-weimar.de/en/university/international/for-students-go-abroad/study-abroad/exchange-places-at-partner-universities/",
+        "note": "Ateneo · destinazioni disponibili tramite il portale dei partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "dae",
+    "name": "Design Academy Eindhoven",
+    "location": "ei",
+    "type": "Privata",
+    "url": "https://www.designacademy.nl",
+    "description": "Accademia dedicata al design contemporaneo, con dipartimenti organizzati attorno a temi di ricerca.",
+    "show": "https://www.designacademy.nl/page/10108/graduation-show-2026",
+    "international": [
+      {
+        "score": 4,
+        "url": "https://www.designacademy.nl/page/5847/student-life",
+        "note": "Accademia · studenti di oltre 40 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.designacademy.nl/page/5839/social-design",
+        "note": "Corso in inglese · Social Design"
+      },
+      {
+        "score": 2,
+        "url": "https://www.designacademy.nl/page/494/erasmus",
+        "note": "Accademia · l’offerta Erasmus citata riguarda il Bachelor. Verificare le possibilità per il master."
+      },
+      null
+    ]
+  },
+  {
+    "id": "kolding",
+    "name": "Kolding School of Design",
+    "location": "ko",
+    "type": "Pubblica",
+    "url": "https://www.designskolenkolding.dk/en",
+    "description": "Scuola danese di design che combina lavoro in officina, progetti di gruppo e collaborazioni esterne.",
+    "international": [
+      null,
+      {
+        "score": 4,
+        "url": "https://www.designskolenkolding.dk/en/line-of-study/play",
+        "note": "Corso in inglese · Design for Play"
+      },
+      {
+        "score": 3,
+        "url": "https://www.designskolenkolding.dk/en/study-at-the-school/udveksling-og-internationalt-samarbejde/exchange",
+        "note": "Scuola · visita di studio presso partner internazionali durante il master."
+      },
+      {
+        "score": 3,
+        "url": "https://www.designskolenkolding.dk/en/the-school/news/leg-paa-tvaers-af-kontinenter",
+        "note": "Design for Play · collaborazione con Universidad de los Andes."
+      }
+    ]
+  },
+  {
+    "id": "konst",
+    "name": "Konstfack",
+    "location": "st",
+    "type": "Pubblica",
+    "url": "https://www.konstfack.se/en/",
+    "description": "Università svedese specializzata in arte, design e artigianato con laboratori di comunicazione e tessile.",
+    "show": "https://www.konstfack.se/en/News/Calendar/2026/Konstfacks-Degree-Exhibition-2026/",
+    "international": [
+      null,
+      {
+        "score": 5,
+        "url": "https://www.konstfack.se/en/Education/Masters-Degree-Programmes/Visual-Communication/",
+        "note": "Corsi in inglese censiti · Visual Communication e CRAFT! – Textiles",
+        "more": "https://www.konstfack.se/en/Education/Masters-Degree-Programmes/CRAFT/Textiles/"
+      },
+      {
+        "score": 4,
+        "url": "https://www.konstfack.se/en/About-Konstfack/Partnership/",
+        "note": "Scuola · circa 50 scuole partner."
+      },
+      {
+        "score": 3,
+        "url": "https://www.konstfack.se/en/News/News-and-press-releases/2025/Konstfack-hosts-NordplusKUNO-course/",
+        "note": "Scuola · laboratorio Nordplus/KUNO 2025 con Helsinki e Vilnius."
+      }
+    ]
+  },
+  {
+    "id": "luca",
+    "name": "LUCA School of Arts",
+    "location": "br",
+    "type": "Privata",
+    "url": "https://www.luca-arts.be/en",
+    "description": "Il campus Sint-Lukas propone percorsi di arti visive, grafica e racconto per immagini.",
+    "show": "https://www.luca-arts.be/en/lucagraduates-25-master-graphic-storytelling-brussels",
+    "international": [
+      {
+        "score": 3,
+        "url": "https://www.luca-arts.be/sites/default/files/2025-01/2024-25_-_lucainternational_-_studying_at_luca_-_werkdocument.pdf#page=24",
+        "note": "Scuola · borsisti in mobilità da 20 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.luca-arts.be/en/master-graphic-storytelling-campus-brussels-sint-lukas",
+        "note": "Corso in inglese · Visual Arts – Graphic Design: Graphic Storytelling"
+      },
+      {
+        "score": 3,
+        "url": "https://www.luca-arts.be/sites/default/files/2025-01/2024-25_-_lucainternational_-_studying_at_luca_-_werkdocument.pdf#page=24",
+        "note": "Scuola · oltre 100 studenti in scambio in uscita."
+      },
+      null
+    ]
+  },
+  {
+    "id": "nantes",
+    "name": "L’École de design Nantes Atlantique",
+    "location": "na",
+    "type": "Privata",
+    "url": "https://www.lecolededesign.com/en",
+    "description": "La scuola di Nantes organizza studi internazionali di design in collaborazione con enti e imprese.",
+    "works": "https://www.lecolededesign.com/en/programs/masters-level-degree/international-design-strategy-studio-france",
+    "international": [
+      {
+        "score": 3,
+        "url": "https://lecolededesign.com/en/international/international-experience",
+        "note": "Scuola · oltre 130 studenti internazionali nel 2023/24."
+      },
+      {
+        "score": 4,
+        "url": "https://www.lecolededesign.com/en/programs/masters-level-degree/international-design-strategy-studio-france",
+        "note": "Corso in inglese · International Master in Design Strategy and Innovation in France – Le Studio France"
+      },
+      {
+        "score": 3,
+        "url": "https://lecolededesign.com/en/international/international-experience",
+        "note": "Scuola · circa 60 studenti in scambio semestrale nel 2023/24."
+      },
+      null
+    ]
+  },
+  {
+    "id": "naba",
+    "name": "NABA – Nuova Accademia di Belle Arti",
+    "location": "mi",
+    "type": "Privata",
+    "url": "https://www.naba.it/en",
+    "description": "Accademia del sistema AFAM con percorsi di progetto orientati alle professioni creative.",
+    "works": "https://www.naba.it/en/projects",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.naba.it/naba/entities/page/material/NABA_II_livello_ENG_26_27.pdf#page=7",
+        "note": "Accademia · oltre 100 Paesi rappresentati."
+      },
+      {
+        "score": 3,
+        "url": "https://www.naba.it/en/postgraduate/communication-design-courses",
+        "note": "Percorso in inglese · Visual Design and Marketing Communication"
+      },
+      {
+        "score": 4,
+        "url": "https://www.naba.it/naba/entities/page/material/NABA_II_livello_ENG_26_27.pdf#page=7",
+        "note": "Accademia · oltre 70 istituti partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "ncad",
+    "name": "National College of Art and Design",
+    "location": "du",
+    "type": "Pubblica",
+    "url": "https://www.ncad.ie",
+    "description": "Il dipartimento di design di Dublino lavora sulla relazione tra persone, oggetti e servizi.",
+    "international": [
+      {
+        "score": 2,
+        "url": "https://www.ncad.ie/files/download/NCAD_Annual_Report_English_2023-2024_-_Compressed.pdf#page=13",
+        "note": "College · la relazione 2023/24 segnala presenze internazionali senza una quota comparabile."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ncad.ie/files/download/MA_Interaction_Design_Prog_Spec.pdf#page=1",
+        "note": "Corso in inglese · Interaction Design"
+      },
+      {
+        "score": 3,
+        "url": "https://www.ncad.ie/files/san_files/FactSheet-NCAD-2025-26.pdf#page=2",
+        "note": "College · procedure Erasmus per candidature da istituti partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "poli",
+    "name": "Politecnico di Milano",
+    "location": "mi",
+    "type": "Pubblica",
+    "url": "https://www.polimi.it/en",
+    "description": "La Scuola del Design integra progettazione, cultura tecnica e ricerca sui servizi.",
+    "works": "https://www.politesi.polimi.it/",
+    "international": [
+      {
+        "score": 3,
+        "url": "https://www.polimi.it/fileadmin/user_upload/Il-Politecnico/governance/rettrice/Discorso_Rettrice_EN_2025_2026.pdf#page=10",
+        "note": "Ateneo · circa 9.000 iscrizioni internazionali segnalate nel 2025/26."
+      },
+      {
+        "score": 5,
+        "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/digital-and-interaction-design",
+        "note": "Corsi in inglese censiti · Digital and Interaction Design e Product Service System Design",
+        "more": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/product-service-system-design"
+      },
+      {
+        "score": 3,
+        "url": "https://www.polimi.it/en/campus-e-servizi/international-mobility",
+        "note": "Ateneo · programmi di mobilità internazionale."
+      },
+      {
+        "score": 4,
+        "url": "https://www.polimi.it/fileadmin/user_upload/Il-Politecnico/governance/rettrice/Discorso_Rettrice_EN_2025_2026.pdf#page=10",
+        "note": "Ateneo · integrazione didattica europea con l’alleanza ENHANCE."
+      }
+    ]
+  },
+  {
+    "id": "srh",
+    "name": "SRH University",
+    "location": "be",
+    "type": "Privata",
+    "url": "https://www.srh-university.de/en/",
+    "description": "A Berlino l’università propone percorsi interdisciplinari fra comunicazione, sostenibilità e innovazione.",
+    "works": "https://www.srh-university.de/en/projekte/signage-as-a-real-world-study-project-at-the-berlin-campus/",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.srh-university.de/en/folder/news/2025/10-25/one-year-after-the-merger-srh-university-starts-the-winter-semester-2025/26-with-significant-growth/",
+        "note": "Ateneo · nuovi iscritti da 120 Paesi nel semestre invernale 2025/26."
+      },
+      {
+        "score": 4,
+        "url": "https://www.srh-university.de/en/master/social-design-sustainable-innovation/v",
+        "note": "Corso in inglese · Social Design & Sustainable Innovation"
+      },
+      {
+        "score": 3,
+        "url": "https://www.srh-university.de/en/your-studies/international-office/our-partner-universities/",
+        "note": "Ateneo · accordi con università estere."
+      },
+      null
+    ]
+  },
+  {
+    "id": "aho",
+    "name": "The Oslo School of Architecture and Design",
+    "location": "os",
+    "type": "Pubblica",
+    "url": "https://www.aho.no/english/",
+    "description": "La scuola di Oslo integra design industriale, interazione e servizi con un approccio sistemico.",
+    "show": "https://www.aho.no/english/about/events/aho-works/aho-works-studio-diploma-exhibition-spring.html",
+    "international": [
+      null,
+      {
+        "score": 4,
+        "url": "https://www.aho.no/english/studies/programmes/master-of-design/",
+        "note": "Corso in inglese · Master of Design"
+      },
+      {
+        "score": 4,
+        "url": "https://www.aho.no/english/studies/exchange/agreements/",
+        "note": "Scuola · più di 50 accordi di scambio."
+      },
+      {
+        "score": 3,
+        "url": "https://www.aho.no/english/about/news/accelerating-zero-emission-shipping-by-human-centr.html",
+        "note": "Scuola · progetto navale con partner accademici e industriali esteri."
+      }
+    ]
+  },
+  {
+    "id": "umea",
+    "name": "Umeå University",
+    "location": "um",
+    "type": "Pubblica",
+    "url": "https://www.umu.se/en/",
+    "description": "Lo Umeå Institute of Design forma progettisti di prodotti industriali attraverso collaborazioni con imprese.",
+    "international": [
+      {
+        "score": 4,
+        "url": "https://www.umu.se/en/umea-institute-of-design/about-us/",
+        "note": "Institute of Design · normalmente oltre 30 nazionalità."
+      },
+      {
+        "score": 4,
+        "url": "https://www.umu.se/en/education/programmes/masters-programme-in-advanced-product-design/",
+        "note": "Corso in inglese · Advanced Product Design"
+      },
+      {
+        "score": 5,
+        "url": "https://www.umu.se/en/about-umea-university/facts-and-figures/figures/",
+        "note": "Ateneo · 557 università partner in 59 Paesi."
+      },
+      null
+    ]
+  },
+  {
+    "id": "upf",
+    "name": "Universitat Pompeu Fabra",
+    "location": "ba",
+    "type": "Pubblica",
+    "url": "https://www.upf.edu/en/",
+    "description": "A Barcellona il dipartimento di ingegneria collabora con comunicazione e discipline umanistiche.",
+    "works": "https://www.upf.edu/en/web/csim/master-thesis",
+    "international": [
+      {
+        "score": 4,
+        "url": "https://www.upf.edu/en/web/international/",
+        "note": "Ateneo · il 35% degli studenti di master era internazionale nel 2022/23."
+      },
+      {
+        "score": 4,
+        "url": "https://www.upf.edu/en/web/csim/about-this-master",
+        "note": "Corso in inglese · Cognitive Systems and Interactive Media"
+      },
+      {
+        "score": 4,
+        "url": "https://www.upf.edu/en/web/international/",
+        "note": "Ateneo · la mobilità ha coinvolto studenti di 50 Paesi nel 2022/23."
+      },
+      {
+        "score": 5,
+        "url": "https://www.upf.edu/en/web/international/",
+        "note": "Ateneo · alleanza EUTOPIA e più programmi Erasmus Mundus."
+      }
+    ]
+  },
+  {
+    "id": "linz",
+    "name": "University of Arts Linz",
+    "location": "li",
+    "type": "Pubblica",
+    "url": "https://www.kunstuni-linz.at/en/",
+    "description": "Università di arti e design che unisce pratica artistica e ricerca sulle interfacce digitali.",
+    "works": "https://www.kunstuni-linz.at/en/university/organisational-structure/institutes/art-and-education/textile-design/news/news/interface-cultures-linz-fmr",
+    "international": [
+      {
+        "score": 4,
+        "url": "https://openday.kunstuni-linz.at/en/info-desk-und-insights/",
+        "note": "Ateneo · studenti provenienti da 60 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.kunstuni-linz.at/fileadmin/media/zentrale_verwaltung/studienplaene_und_anrechnungen/Studienplaene_aktuell/Studienplan_Master_IC_20260428.pdf",
+        "note": "Corso in inglese · Interface Cultures"
+      },
+      {
+        "score": 4,
+        "url": "https://www.kunstuni-linz.at/en/studies/international-issues/partneruniversities",
+        "note": "Ateneo · circa 100 università partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "delft",
+    "name": "TU Delft",
+    "location": "loc-delft",
+    "type": "Pubblica",
+    "url": "https://www.tudelft.nl/",
+    "description": "La facoltà di Industrial Design Engineering studia le relazioni fra persone, tecnologia e prodotti.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://filelist.tudelft.nl/TUDelft/Onderwijs/Opleidingen/Exchange/Factsheet%2023-24.pdf#page=5",
+        "note": "Ateneo · oltre 100 nazionalità nella scheda 2023/24."
+      },
+      {
+        "score": 4,
+        "url": "https://www.tudelft.nl/en/education/programmes/masters/dfi/msc-design-for-interaction",
+        "note": "Corso in inglese · Design for Interaction"
+      },
+      {
+        "score": 4,
+        "url": "https://www.tudelft.nl/en/ide/education/ide-masters-programmes/other-opportunities",
+        "note": "Facoltà di Industrial Design Engineering · 60 università partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "twente",
+    "name": "University of Twente",
+    "location": "loc-twente",
+    "type": "Pubblica",
+    "url": "https://www.utwente.nl/",
+    "description": "Il dipartimento integra la progettazione industriale con le scienze ingegneristiche.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.utwente.nl/en/education/bachelor/",
+        "note": "Ateneo · studenti da oltre 100 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.utwente.nl/en/education/master/programmes/industrial-design-engineering/masters-structure/factsheet/",
+        "note": "Corso in inglese · Industrial Design Engineering"
+      },
+      {
+        "score": 5,
+        "url": "https://www.utwente.nl/en/about-us/collaboration/global-engagement/international-relations-partnerships/",
+        "note": "Ateneo · circa 190 accordi europei per i master."
+      },
+      null
+    ]
+  },
+  {
+    "id": "kabk",
+    "name": "Royal Academy of Art, The Hague (KABK)",
+    "location": "loc-kabk",
+    "type": "Privata",
+    "url": "https://www.kabk.nl/",
+    "description": "L’accademia dell’Aia ospita laboratori di grafica e disegno dei caratteri.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.kabk.nl/en/about/international",
+        "note": "Accademia · circa il 56% degli studenti è internazionale."
+      },
+      {
+        "score": 4,
+        "url": "https://www.kabk.nl/en/programmes/master/type-and-media",
+        "note": "Corso in inglese · Type and Media"
+      },
+      {
+        "score": 3,
+        "url": "https://www.kabk.nl/en/about/international",
+        "note": "Accademia · scambi per studenti e docenti ospiti."
+      },
+      null
+    ]
+  },
+  {
+    "id": "pzi",
+    "name": "Piet Zwart Institute",
+    "location": "loc-pzi",
+    "type": "Privata",
+    "url": "https://www.rotterdamuas.com/",
+    "description": "La scuola di secondo ciclo della Willem de Kooning Academy sviluppa pratiche editoriali sperimentali.",
+    "international": [
+      null,
+      {
+        "score": 4,
+        "url": "https://www.rotterdamuas.com/programmes/master/experimental-publishing/",
+        "note": "Corso in inglese · Fine Art and Design – Experimental Publishing"
+      },
+      {
+        "score": 3,
+        "url": "https://www.wdka.nl/admissions/exchange-programmes-wdka",
+        "note": "Willem de Kooning Academy · programmi di scambio, accesso XPUB da verificare."
+      },
+      {
+        "score": 3,
+        "url": "https://www.wdka.nl/stories/me-you-us-transforming-fashion-education-with-digital-tools",
+        "note": "Accademia · progetto didattico con Lubiana e Kolding nel settore moda."
+      }
+    ]
+  },
+  {
+    "id": "st",
+    "name": "Sint Lucas Antwerpen",
+    "location": "loc-st",
+    "type": "Privata",
+    "url": "https://www.sintlucasantwerpen.be/",
+    "description": "La scuola d’arte di KdG riunisce pratiche visive, ricerca e tecnologie creative.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.kdg.be/en/about-us/facts-and-figures",
+        "note": "KdG · 133 nazionalità rappresentate."
+      },
+      {
+        "score": 3,
+        "url": "https://www.sintlucasantwerpen.be/en/get-to-know-our-study-programmes/master-of-visual-arts/",
+        "note": "Percorso in inglese · Master of Visual Arts – Technological Context"
+      },
+      {
+        "score": 5,
+        "url": "https://www.kdg.be/en/about-us/facts-and-figures",
+        "note": "KdG · 303 partner di scambio internazionali."
+      },
+      null
+    ]
+  },
+  {
+    "id": "aal",
+    "name": "Aalborg University Copenhagen",
+    "location": "loc-aal",
+    "type": "Pubblica",
+    "url": "https://www.en.aau.dk/",
+    "description": "Nel campus di Copenaghen la progettazione dei servizi si studia lavorando su problemi concreti.",
+    "international": [
+      {
+        "score": 3,
+        "url": "https://www.en.aau.dk/welcome-day-for-international-students-at-aau-n91046",
+        "note": "Ateneo · oltre 700 nuovi studenti internazionali nell’accoglienza descritta."
+      },
+      {
+        "score": 4,
+        "url": "https://www.en.aau.dk/education/master/service-systems-design",
+        "note": "Corso in inglese · Service Systems Design"
+      },
+      {
+        "score": 3,
+        "url": "https://www.students.aau.dk/choices-along-the-way-and-jobs/stays-abroad/study-abroad/erasmus-exchange-in-particular-eu-eea",
+        "note": "Ateneo · accordi internazionali, in prevalenza Erasmus+."
+      },
+      null
+    ]
+  },
+  {
+    "id": "goth",
+    "name": "University of Gothenburg – HDK-Valand",
+    "location": "loc-goth",
+    "type": "Pubblica",
+    "url": "https://www.gu.se/",
+    "description": "L’accademia di arte e design promuove pratiche di progetto in collaborazione con organizzazioni esterne.",
+    "international": [
+      null,
+      {
+        "score": 4,
+        "url": "https://www.gu.se/en/study-gothenburg/mfa-in-design-with-specialisation-in-embedded-design-k2emd",
+        "note": "Corso in inglese · Design with Specialisation in Embedded Design"
+      },
+      {
+        "score": 3,
+        "url": "https://www.gu.se/exchange-studies-at-hdk-valand-academy-of-art-and-design",
+        "note": "HDK-Valand · scambi su nomina dell’istituto di origine."
+      },
+      {
+        "score": 4,
+        "url": "https://www.gu.se/en/collaboration-and-innovation/networks-partners-and-collaborations/eutopia",
+        "note": "Ateneo · progetti brevi e mobilità con altri nove atenei in EUTOPIA."
+      }
+    ]
+  },
+  {
+    "id": "lund",
+    "name": "Lund University",
+    "location": "loc-lund",
+    "type": "Pubblica",
+    "url": "https://www.lunduniversity.lu.se/",
+    "description": "La scuola di design industriale si trova nella facoltà di ingegneria di Lund.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.lunduniversity.lu.se/about-university/university-glance/facts-and-figures",
+        "note": "Ateneo · studenti da oltre 130 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.lunduniversity.lu.se/study/industrial-design-masters-programme-TAIDE",
+        "note": "Corso in inglese · Industrial Design"
+      },
+      {
+        "score": 5,
+        "url": "https://www.lunduniversity.lu.se/about-university/university-glance/facts-and-figures",
+        "note": "Ateneo · oltre 600 partner in 70 Paesi."
+      },
+      null
+    ]
+  },
+  {
+    "id": "malmo",
+    "name": "Malmö University",
+    "location": "loc-malmo",
+    "type": "Pubblica",
+    "url": "https://mau.se/",
+    "description": "L’università studia le tecnologie interattive combinando progettazione e ricerca con gli utenti.",
+    "international": [
+      {
+        "score": 4,
+        "url": "https://student-acc.mau.se/en/jobs-and-internships/get-involved/international-mentor/",
+        "note": "Ateneo · circa 85 nazionalità fra i nuovi studenti internazionali."
+      },
+      {
+        "score": 4,
+        "url": "https://mau.se/en/study-education/programme/taind/",
+        "note": "Corso in inglese · Interaction Design, Master's Programme (Two-Year)"
+      },
+      {
+        "score": 3,
+        "url": "https://mau.se/en/collaboration-and-innovation/collaboration-areas/international/",
+        "note": "Ateneo · mobilità per studenti e personale con partner internazionali."
+      },
+      null
+    ]
+  },
+  {
+    "id": "boras",
+    "name": "University of Borås – Swedish School of Textiles",
+    "location": "loc-boras",
+    "type": "Pubblica",
+    "url": "https://www.hb.se/",
+    "description": "La scuola tessile riunisce ricerca sui materiali, moda e sperimentazione di laboratorio.",
+    "international": [
+      {
+        "score": 2,
+        "url": "https://www.hb.se/en/about-ub/news-and-events/news-archive/2026/october/students-from-around-the-world-meet-in-textile-production-and-innovation/",
+        "note": "Scuola tessile · presenza internazionale documentata in un altro percorso, di primo ciclo."
+      },
+      {
+        "score": 4,
+        "url": "https://www.hb.se/en/international-student/program/programmes/master-programme-in-textile-and-fashion-design-specialisation-in-fashion-design/",
+        "note": "Corso in inglese · Textile and Fashion Design – Fashion Design"
+      },
+      {
+        "score": 4,
+        "url": "https://www.hb.se/en/student/my-studies/study-abroad/exchange-studies/",
+        "note": "Ateneo · oltre 125 accordi in 35 Paesi."
+      },
+      {
+        "score": 3,
+        "url": "https://www.hb.se/en/research/research-portal/projects/education4fashiontech/",
+        "note": "Scuola tessile · collaborazione con Milano e London College of Fashion."
+      }
+    ]
+  },
+  {
+    "id": "kth",
+    "name": "KTH Royal Institute of Technology",
+    "location": "st",
+    "type": "Pubblica",
+    "url": "https://www.kth.se/",
+    "description": "L’istituto tecnologico di Stoccolma applica informatica e progettazione ai media interattivi.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.kth.se/en/om/fakta/visste-du-att-1.1392264",
+        "note": "Ateneo · circa 100 nazionalità fra studenti e personale."
+      },
+      {
+        "score": 4,
+        "url": "https://www.kth.se/en/studies/master/interactive-media-technology",
+        "note": "Corso in inglese · Interactive Media Technology"
+      },
+      {
+        "score": 5,
+        "url": "https://www.kth.se/en/studies/exchange",
+        "note": "Ateneo · circa 200 università partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "chalmers",
+    "name": "Chalmers University of Technology",
+    "location": "loc-goth",
+    "type": "Privata",
+    "url": "https://www.chalmers.se/",
+    "description": "Università tecnologica gestita da una fondazione, con percorsi di progettazione centrata sulle persone.",
+    "international": [
+      {
+        "score": 2,
+        "url": "https://www.chalmers.se/en/current/news/more-female-students-enrolling-at-chalmers/",
+        "note": "Ateneo · origini diverse fra gli iscritti internazionali ai master. La quota complessiva non è precisata."
+      },
+      {
+        "score": 3,
+        "url": "https://www.chalmers.se/en/education/find-masters-programme/specialisations/human-centred-design-and-engineering-interaction-design/",
+        "note": "Percorso in inglese · Human-Centred Design and Engineering – Interaction Design"
+      },
+      {
+        "score": 3,
+        "url": "https://www.chalmers.se/en/education/your-studies/exchange-studies-and-international-opportunities/exchange-studies/",
+        "note": "Ateneo · possibilità di semestre o anno presso università partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "dess",
+    "name": "Hochschule Anhalt",
+    "location": "loc-dess",
+    "type": "Pubblica",
+    "url": "https://www.hs-anhalt.de/",
+    "description": "Il campus di Dessau riunisce studenti di diverse discipline in laboratori di design integrato.",
+    "international": [
+      {
+        "score": 2,
+        "url": "https://www.hs-anhalt.de/studiengaenge/mid",
+        "note": "Corso · studenti di diversi Paesi e designer internazionali ospiti, senza quota pubblicata."
+      },
+      {
+        "score": 4,
+        "url": "https://www.hs-anhalt.de/studiengaenge/mid",
+        "note": "Corso in inglese · Integrated Design"
+      },
+      {
+        "score": 3,
+        "url": "https://www.hs-anhalt.de/en/international/studyexchange-and-internship-abroad/partner-universities.html",
+        "note": "Ateneo · banca dati degli accordi di cooperazione."
+      },
+      null
+    ]
+  },
+  {
+    "id": "ham",
+    "name": "University of Europe for Applied Sciences",
+    "location": "loc-ham",
+    "type": "Privata",
+    "url": "https://www.ue-germany.com/",
+    "description": "L’Innovation Hub di Potsdam collega progettazione visiva ed esperienza digitale.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.ue-germany.com/about-us",
+        "note": "Ateneo · oltre 140 nazionalità, dato aggregato fra sedi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ue-germany.com/programmes/master/visual-and-experience-design",
+        "note": "Corso in inglese · Visual & Experience Design"
+      },
+      {
+        "score": 3,
+        "url": "https://www.ue-germany.com/students/student-departments/international/partner-universities",
+        "note": "Ateneo · semestri all’estero presso istituti partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "rhein",
+    "name": "Hochschule Rhein-Waal",
+    "location": "loc-rhein",
+    "type": "Pubblica",
+    "url": "https://www.hochschule-rhein-waal.de/",
+    "description": "La facoltà di comunicazione e ambiente combina design delle interfacce e tecnologie digitali.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.hochschule-rhein-waal.de/en/study/during-your-studies/semester-abroad/a-semester-with-us",
+        "note": "Ateneo · studenti da oltre 120 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.hochschule-rhein-waal.de/en/design-and-interaction-ma",
+        "note": "Corso in inglese · Design and Interaction"
+      },
+      {
+        "score": 3,
+        "url": "https://www.hochschule-rhein-waal.de/en/study/during-your-studies/semester-abroad/a-semester-with-us",
+        "note": "Ateneo · scambi semestrali con istituzioni partner."
+      },
+      null
+    ]
+  },
+  {
+    "id": "koln",
+    "name": "Köln International School of Design",
+    "location": "loc-koln",
+    "type": "Pubblica",
+    "url": "https://kisd.de/",
+    "description": "La scuola della TH Köln organizza la ricerca progettuale in gruppi tematici.",
+    "international": [
+      {
+        "score": 4,
+        "url": "https://kisd.de/en/study/modes-of-teaching/",
+        "note": "Scuola · il 20% degli studenti è internazionale."
+      },
+      {
+        "score": 4,
+        "url": "https://kisd.de/en/application/ma-integrated-design/study-course-and-course-selection/",
+        "note": "Corso in inglese · Integrated Design Research – Integrated Design"
+      },
+      {
+        "score": 4,
+        "url": "https://kisd.de/en/study/modes-of-teaching/",
+        "note": "Scuola · cooperazione con oltre 65 università di design."
+      },
+      null
+    ]
+  },
+  {
+    "id": "tcd",
+    "name": "Trinity College Dublin",
+    "location": "du",
+    "type": "Pubblica",
+    "url": "https://www.tcd.ie/",
+    "description": "La School of Computer Science and Statistics accoglie anche profili artistici nei laboratori multimediali.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.tcd.ie/study/assets/PDF/TCD-Undergraduate-Prospectus-2027.pdf#page=4",
+        "note": "Ateneo · studenti da 131 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/",
+        "note": "Corso in inglese · Interactive Digital Media"
+      },
+      {
+        "score": 4,
+        "url": "https://www.tcd.ie/study/assets/PDF/TCD-Undergraduate-Prospectus-2027.pdf#page=4",
+        "note": "Ateneo · partner di scambio in 47 Paesi."
+      },
+      null
+    ]
+  },
+  {
+    "id": "ul",
+    "name": "University of Limerick",
+    "location": "loc-ul",
+    "type": "Pubblica",
+    "url": "https://www.ul.ie/",
+    "description": "L’università offre percorsi che coniugano tecnologie interattive, arte e ricerca sull’esperienza.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.ul.ie/scieng/awards-and-accreditations",
+        "note": "Ateneo · studenti internazionali da oltre 100 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.ul.ie/study/postgraduate/interaction-and-experience-design-ma-or-msc",
+        "note": "Corso in inglese · Interaction and Experience Design"
+      },
+      {
+        "score": 5,
+        "url": "https://www.ul.ie/presidents-office/university-profile/facts-and-figures",
+        "note": "Ateneo · sedi partner in 68 Paesi."
+      },
+      null
+    ]
+  },
+  {
+    "id": "pt",
+    "name": "IADE – Universidade Europeia",
+    "location": "loc-pt",
+    "type": "Privata",
+    "url": "https://www.iade.europeia.pt/",
+    "description": "La facoltà di design, tecnologia e comunicazione di Lisbona integra pratica creativa e programmazione.",
+    "international": [
+      null,
+      {
+        "score": 4,
+        "url": "https://www.iade.europeia.pt/en/masters-degrees/master-creative-computing-artificial-intelligence/",
+        "note": "Corso in inglese · Creative Computing and Artificial Intelligence"
+      },
+      {
+        "score": 4,
+        "url": "https://www.iade.europeia.pt/en/mobility-programs/",
+        "note": "IADE · circa 100 accordi di cooperazione."
+      },
+      {
+        "score": 4,
+        "url": "https://www.iade.europeia.pt/en/international-experience/",
+        "note": "IADE · settimana internazionale annuale con oltre 50 ospiti da atenei esteri."
+      }
+    ]
+  },
+  {
+    "id": "fh",
+    "name": "FH JOANNEUM",
+    "location": "loc-fh",
+    "type": "Pubblica",
+    "url": "https://www.fh-joanneum.at/",
+    "description": "A Graz la scuola di scienze applicate sviluppa interfacce in collaborazione con imprese e istituzioni.",
+    "international": [
+      {
+        "score": 3,
+        "url": "https://www.fh-joanneum.at/en/university/organisation/service-departments/international-relations/",
+        "note": "Ateneo · su circa 1.400 studenti regolari seguiti dall’ufficio internazionale, la metà proviene da Paesi terzi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.fh-joanneum.at/interaction-design/master/en/",
+        "note": "Corso in inglese · Interaction Design"
+      },
+      {
+        "score": 5,
+        "url": "https://www.fh-joanneum.at/en/university/organisation/service-departments/international-relations/",
+        "note": "Ateneo · oltre 300 accordi di collaborazione nel mondo."
+      },
+      null
+    ]
+  },
+  {
+    "id": "salz2",
+    "name": "Paris Lodron Universität Salzburg",
+    "location": "loc-salz2",
+    "type": "Pubblica",
+    "url": "https://www.plus.ac.at/",
+    "description": "L’università gestisce con FH Salzburg il programma congiunto di interazione uomo-computer.",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.plus.ac.at/the-university-of-salzburg/about-the-plus/?lang=en",
+        "note": "Universität Salzburg · studenti da 130 Paesi."
+      },
+      {
+        "score": 4,
+        "url": "https://www.plus.ac.at/studium/studienangebot/masterstudien/human-computer-interaction/?lang=en",
+        "note": "Corso in inglese · Human-Computer Interaction"
+      },
+      {
+        "score": 3,
+        "url": "https://www.plus.ac.at/international-relations-department/international-relations-office/service-for-students/go-abroad/study-placements/isep-international-student-exchange-program/?lang=en",
+        "note": "Universität Salzburg · adesione alla rete di mobilità ISEP."
+      },
+      null
+    ]
+  },
+  {
+    "id": "luxe",
+    "name": "Université du Luxembourg",
+    "location": "loc-luxe",
+    "type": "Pubblica",
+    "url": "https://www.uni.lu/",
+    "description": "Il campus di Belval ospita gli studi di progettazione architettonica e territoriale della facoltà di scienze umane.",
+    "works": "https://www.uni.lu/fhse-en/study-programs/master-in-architecture/programme/",
+    "international": [
+      {
+        "score": 5,
+        "url": "https://www.uni.lu/wp-content/uploads/sites/9/2025/03/WEB_study_programs_DEPLIANT_03.2025.pdf#page=9",
+        "note": "Ateneo · 60% di studenti internazionali secondo la brochure 2025."
+      },
+      {
+        "score": 4,
+        "url": "https://www.uni.lu/fhse-en/study-programs/master-in-architecture/",
+        "note": "Corso in inglese · Master in Architecture"
+      },
+      {
+        "score": 3,
+        "url": "https://www.uni.lu/en/mobility/outgoing-student-mobility/global-exchange-programme/",
+        "note": "Ateneo · oltre 40 destinazioni extraeuropee nel Global Exchange Programme."
+      },
+      null
+    ]
+  }
+]
