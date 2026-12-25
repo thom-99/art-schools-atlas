@@ -1,6 +1,6 @@
 # Atlante del design
 
-Apri **Atlante.html** nel browser. Il file contiene l’interfaccia, il catalogo e i confini geografici. Funziona anche copiato da solo. Per lavorare sui sorgenti apri invece **index.html** nella cartella del progetto.
+Apri **Atlante.html** nel browser. Il file contiene l’interfaccia, il catalogo e i confini geografici. Funziona anche copiato da solo. La pagina principale **index.html** contiene la stessa versione completa. Per modificare la struttura della pagina usa **template.html**.
 
 ## Consultazione
 
@@ -27,7 +27,7 @@ Le fonti modificabili sono in `data/`.
 - `cycles.json` collega corso e anno di ingresso a un bando. Ogni evento usa una data ISO, un tipo e, quando disponibili, orario con fuso, turno e URL specifico. Per associare le finestre usare “Apertura” e “Domanda” con lo stesso turno. Le schede ammettono una data di verifica `checked` specifica.
 - `europe.json` contiene confini semplificati da [Natural Earth](https://www.naturalearthdata.com/), in pubblico dominio. Le coordinate sono longitudine e latitudine. [Leaflet 1.9.4](https://leafletjs.com/) viene caricato da unpkg con verifica di integrità. In assenza di rete restano disponibili la mappa vettoriale locale e i comandi di navigazione. Non vengono richieste tessere cartografiche esterne.
 
-Dopo le modifiche rigenera `catalog.js` e `Atlante.html` con Python 3 e verifica i dati con Node.js.
+Dopo le modifiche rigenera `catalog.js`, `index.html` e `Atlante.html` con Python 3 e verifica i dati con Node.js.
 
 ```sh
 python3 build.py

@@ -3,6 +3,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 import assert from "node:assert/strict";
 const read = (p) => fs.readFileSync(p, "utf8");
+assert.equal(read("index.html"), read("Atlante.html"));
 for (const width of [1440, 390]) {
   const window = new Window({
     url: "http://localhost:8765/",
@@ -15,8 +16,8 @@ for (const width of [1440, 390]) {
     },
   });
   const { document } = window;
-  document.body.innerHTML = read("Atlante.html").split("<body>")[1].split("</body>")[0];
-  document.head.innerHTML = read("Atlante.html").split("<head>")[1].split("</head>")[0];
+  document.body.innerHTML = read("index.html").split("<body>")[1].split("</body>")[0];
+  document.head.innerHTML = read("index.html").split("<head>")[1].split("</head>")[0];
   const q = (s) => document.querySelector(s);
   Object.defineProperties(q("#map"), {
     clientWidth: { value: width === 390 ? 390 : 1010 },
